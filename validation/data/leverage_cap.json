@@ -1,0 +1,74 @@
+{
+ "aave_core_2025-05-01": {
+  "n": 209,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 7.963501254856589,
+  "lev_w_uncapped": 7.963501254856589,
+  "q50_w": 10.398325696213929,
+  "q90_w": 13.160426748820408,
+  "max_lev": 18.853676693255874
+ },
+ "spark_2025-05-01": {
+  "n": 42,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 7.618069575704383,
+  "lev_w_uncapped": 7.618069575704383,
+  "q50_w": 7.814791198598115,
+  "q90_w": 10.528164379661764,
+  "max_lev": 12.163071795337737
+ },
+ "aave_lido_2025-05-01": {
+  "n": 73,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 8.83756231789557,
+  "lev_w_uncapped": 8.83756231789557,
+  "q50_w": 9.04809293092518,
+  "q90_w": 13.046420641189604,
+  "max_lev": 19.76174008513287
+ },
+ "aave_core_2026-11-26": {
+  "n": 203,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 10.650346460116886,
+  "lev_w_uncapped": 10.650346460116886,
+  "q50_w": 10.641925864334592,
+  "q90_w": 12.064969586184265,
+  "max_lev": 19.746398794726865
+ },
+ "spark_2026-11-26": {
+  "n": 71,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 9.280180244657135,
+  "lev_w_uncapped": 9.280180244657135,
+  "q50_w": 9.99805279913022,
+  "q90_w": 11.306151725837971,
+  "max_lev": 14.06912753813573
+ },
+ "aave_lido_2026-11-26": {
+  "n": 62,
+  "n_nonpositive_equity": 0,
+  "wst_nonpositive_equity": 0.0,
+  "n_capped": 0,
+  "wst_capped": 0.0,
+  "lev_w_capped": 16.86364719688298,
+  "lev_w_uncapped": 16.86364719688298,
+  "q50_w": 16.089391003205527,
+  "q90_w": 27.533004616871448,
+  "max_lev": 27.566972490903957
+ }
+}

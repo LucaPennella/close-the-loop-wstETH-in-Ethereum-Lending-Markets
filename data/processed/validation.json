@@ -1,0 +1,23 @@
+{
+ "snapshots": 144,
+ "median_abs_rel_err": 2.272588377093198e-07,
+ "max_abs_rel_err": 8.72254023295135e-05,
+ "share_within_0.1pct": 1.0,
+ "worst": {
+  "pool": "aave_core",
+  "date": "2026-07-01 00:00:00",
+  "rel_err": "-8.72254023295135e-05"
+ },
+ "neg_equity_position_snapshots": 845,
+ "oracle_ratio_min": 0.996139190793939,
+ "oracle_ratio_first_ge_0.9995": {
+  "aave_core": "2023-06-01",
+  "spark": "2023-06-01",
+  "aave_lido": "2024-10-01"
+ },
+ "oracle_ratio_last_below_0.9995": {
+  "aave_core": "2023-05-01",
+  "spark": "2023-12-01",
+  "aave_lido": null
+ }
+}

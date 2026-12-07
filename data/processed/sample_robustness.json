@@ -1,0 +1,108 @@
+{
+ "funnel": {
+  "aave_core": {
+   "ever_supplied": 13317,
+   "with_balance_end": 3364,
+   "levered_end": 2610,
+   "loop_end": 203,
+   "mixed_end": 36,
+   "other_debt_end": 2371,
+   "wst_end": 992227.5277285408,
+   "wst_loop_end": 214318.9354631816
+  },
+  "spark": {
+   "ever_supplied": 1935,
+   "with_balance_end": 442,
+   "levered_end": 384,
+   "loop_end": 71,
+   "mixed_end": 0,
+   "other_debt_end": 313,
+   "wst_end": 1052028.219178068,
+   "wst_loop_end": 321651.5281765649
+  },
+  "aave_lido": {
+   "ever_supplied": 1302,
+   "with_balance_end": 275,
+   "levered_end": 154,
+   "loop_end": 62,
+   "mixed_end": 5,
+   "other_debt_end": 87,
+   "wst_end": 48760.87780991352,
+   "wst_loop_end": 14028.987243715386
+  }
+ },
+ "thresholds": {
+  "end": {
+   "date": "2026-11-26",
+   "0.5": {
+    "loop_share_of_collateral": 0.262778347954094,
+    "loop_wst": 549999.4508834617,
+    "lev_w": 10.007528108729147,
+    "n": 336
+   },
+   "0.67": {
+    "loop_share_of_collateral": 0.2607341363536694,
+    "loop_wst": 545720.8820193346,
+    "lev_w": 9.99670846894856,
+    "n": 314
+   },
+   "0.8": {
+    "loop_share_of_collateral": 0.2605508512080673,
+    "loop_wst": 545337.2631625258,
+    "lev_w": 10.001923818380906,
+    "n": 305
+   },
+   "0.9": {
+    "loop_share_of_collateral": 0.2603448920352386,
+    "loop_wst": 544906.1871897825,
+    "lev_w": 9.996994764865494,
+    "n": 296
+   }
+  },
+  "peak": {
+   "date": "2025-05-01",
+   "0.5": {
+    "loop_share_of_collateral": 0.3940373029750969,
+    "loop_wst": 900730.7147650048,
+    "lev_w": 8.0432939898327,
+    "n": 324
+   },
+   "0.67": {
+    "loop_share_of_collateral": 0.3938886045147572,
+    "loop_wst": 900390.8046360526,
+    "lev_w": 8.045374571015978,
+    "n": 309
+   },
+   "0.8": {
+    "loop_share_of_collateral": 0.3937212578411241,
+    "loop_wst": 900008.2665163949,
+    "lev_w": 8.047811947749276,
+    "n": 301
+   },
+   "0.9": {
+    "loop_share_of_collateral": 0.3885767381761078,
+    "loop_wst": 888248.3979963183,
+    "lev_w": 8.09305304982616,
+    "n": 289
+   }
+  }
+ },
+ "ever": {
+  "aave_core": {
+   "accounts": 10391,
+   "loopers": 1214
+  },
+  "spark": {
+   "accounts": 1480,
+   "loopers": 262
+  },
+  "aave_lido": {
+   "accounts": 980,
+   "loopers": 292
+  }
+ },
+ "bimodality_end": {
+  "wst_share_ge_0.9_or_le_0.1": 0.7115632485288701,
+  "weth_debt_share_ge_0.9_or_le_0.1": 0.9932237979550499
+ }
+}

@@ -1,0 +1,107 @@
+{
+ "aave_core": {
+  "wst_supply_events": 55689,
+  "wst_supplied": 51483051.73510961,
+  "accounts": 13317,
+  "atomic_share_volume": 0.7315968601121582,
+  "atomic_share_events": 0.12329185296916806,
+  "atomic_with_aave_flashloan_share": 0.09394115933585785,
+  "iterative_share_volume": 0.011624016202839494,
+  "iterative_sessions": 508,
+  "iterative_accounts": 292,
+  "iterative_rounds_median": 3.0,
+  "iterative_rounds_max": 33,
+  "proxy_share_volume": 0.012149526104776869,
+  "atomic_unwind_share_volume": 0.668246799682076,
+  "liq_n": 1867,
+  "liq_wst_seized": 136555.42138201688,
+  "liq_by_debt_class_n": {
+   "stablecoin": 1669,
+   "other": 149,
+   "WETH": 49
+  },
+  "liq_by_debt_class_wst": {
+   "WETH": 8952.18,
+   "other": 7345.39,
+   "stablecoin": 120257.85
+  },
+  "turnover_ratio": null
+ },
+ "spark": {
+  "wst_supply_events": 11741,
+  "wst_supplied": 12702625.01685864,
+  "accounts": 1935,
+  "atomic_share_volume": 0.3923742098739702,
+  "atomic_share_events": 0.27076058257388635,
+  "atomic_with_aave_flashloan_share": 0.20195029883611199,
+  "iterative_share_volume": 0.027570811191160702,
+  "iterative_sessions": 222,
+  "iterative_accounts": 81,
+  "iterative_rounds_median": 3.0,
+  "iterative_rounds_max": 41,
+  "proxy_share_volume": 0.009071327803786807,
+  "atomic_unwind_share_volume": 0.21436054506578295,
+  "liq_n": 276,
+  "liq_wst_seized": 13969.57056968921,
+  "liq_by_debt_class_n": {
+   "stablecoin": 270,
+   "other": 3,
+   "WETH": 3
+  },
+  "liq_by_debt_class_wst": {
+   "WETH": 0.0,
+   "other": 84.83,
+   "stablecoin": 13884.74
+  },
+  "turnover_ratio": null
+ },
+ "aave_lido": {
+  "wst_supply_events": 15942,
+  "wst_supplied": 3686178.390718374,
+  "accounts": 1302,
+  "atomic_share_volume": 0.5940321032129524,
+  "atomic_share_events": 0.09678835779701418,
+  "atomic_with_aave_flashloan_share": 0.06545690213869086,
+  "iterative_share_volume": 0.05815846934334363,
+  "iterative_sessions": 214,
+  "iterative_accounts": 89,
+  "iterative_rounds_median": 3.0,
+  "iterative_rounds_max": 24,
+  "proxy_share_volume": 0.006981342261281934,
+  "atomic_unwind_share_volume": 0.3434243544581801,
+  "liq_n": 136,
+  "liq_wst_seized": 4192.406008625583,
+  "liq_by_debt_class_n": {
+   "stablecoin": 108,
+   "WETH": 28
+  },
+  "liq_by_debt_class_wst": {
+   "WETH": 2329.09,
+   "stablecoin": 1863.32
+  },
+  "turnover_ratio": null
+ },
+ "transfer_volume_in_pool_txs": {
+  "2023": {
+   "share_vol": 0.41622229149617723,
+   "share_n": 0.06109903020684111,
+   "vol": 57116653.898118824
+  },
+  "2024": {
+   "share_vol": 0.40600526803152265,
+   "share_n": 0.07717969153611408,
+   "vol": 111322595.95602834
+  },
+  "2025": {
+   "share_vol": 0.5741019415459896,
+   "share_n": 0.09903455057435301,
+   "vol": 102386466.87579605
+  },
+  "2026": {
+   "share_vol": 0.7765099418726793,
+   "share_n": 0.07532812820787399,
+   "vol": 409617436.0086069
+  }
+ },
+ "transfer_volume_in_pool_txs_total": 0.6551951680744884
+}

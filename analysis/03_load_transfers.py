@@ -2,13 +2,13 @@
 import os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import pandas as pd, glob, os
-# AFT'25 public repository: git clone https://github.com/LucaPennella/money-in-motion-lsts ext/money-in-motion-lsts
+# Public dataset of Kraner et al. (AFT 2025); clone it into ext/ or point AFT_REPO to a copy.
 AFT_REPO = os.getenv("AFT_REPO", os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "ext", "money-in-motion-lsts"))
 OUT0 = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "processed", "wsteth_transfers_aft.parquet")
 if not os.path.isdir(AFT_REPO) and os.path.isdir(OUT0):
     print("AFT'25 repo not cloned: using the shipped data/processed/wsteth_transfers_aft.parquet"); sys.exit(0)
 if not os.path.isdir(AFT_REPO):
-    sys.exit(f"AFT'25 repo not found at {AFT_REPO}: git clone https://github.com/LucaPennella/money-in-motion-lsts ext/money-in-motion-lsts")
+    sys.exit(f"AFT'25 dataset not found at {AFT_REPO}: clone the public repository of Kraner et al. (AFT 2025) there or set AFT_REPO")
 SRC = AFT_REPO + "/input/wstETH_event/*.parquet"
 OUT = os.path.join(os.path.dirname(__file__), "..", "data", "processed", "wsteth_transfers_aft.parquet")
 dfs = []

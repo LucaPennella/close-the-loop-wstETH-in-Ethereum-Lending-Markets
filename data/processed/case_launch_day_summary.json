@@ -1,0 +1,105 @@
+{
+ "window_blocks": [
+  16496985,
+  16504185
+ ],
+ "window_utc": [
+  "2023-01-27T08:34:12.392000+00:00",
+  "2023-01-28T08:41:42.082400+00:00"
+ ],
+ "n_tx": 95,
+ "n_senders": 36,
+ "by_channel": {
+  "Direct Pool call": 66,
+  "V2->V3 migration helper": 18,
+  "Automation recipe (smart wallet)": 8,
+  "Swap adapter": 2,
+  "Smart-wallet module": 1
+ },
+ "migrations_from_v2_steth": 18,
+ "median_logs_per_tx": 7.0,
+ "max_logs_per_tx": 79,
+ "wst_supplied_total": 3261.340911443736,
+ "borrows_by_asset": {
+  "DAI": {
+   "n": 6,
+   "amount": 177911.97
+  },
+  "USDC": {
+   "n": 15,
+   "amount": 810082.03
+  },
+  "WBTC": {
+   "n": 2,
+   "amount": 0.96
+  },
+  "WETH": {
+   "n": 15,
+   "amount": 1048.26
+  },
+  "wstETH": {
+   "n": 12,
+   "amount": 556.98
+  }
+ },
+ "iterative_loopers": [
+  {
+   "account": "0x523b27014b865c4d8f3dac9c6e3b1bad13d22b87",
+   "sequence": "SBSBBSBBSBSBBSSSBB",
+   "rounds": 6,
+   "minutes": 645.1,
+   "median_gap_s": 494.7552,
+   "borrowed": {
+    "DAI": 151273.0,
+    "USDC": 586669.62
+   },
+   "wst_supplied": 600.07
+  },
+  {
+   "account": "0x6cd71d6cb7824add7c277f2ca99635d98f8b9248",
+   "sequence": "SBSBSBSBSSBS",
+   "rounds": 5,
+   "minutes": 682.1,
+   "median_gap_s": 60.336,
+   "borrowed": {
+    "USDC": 163460.17,
+    "wstETH": 129.83
+   },
+   "wst_supplied": 344.18
+  },
+  {
+   "account": "0xdc2545c1bbca4dba3bcbd600c2fc7fa3ec41d163",
+   "sequence": "SBSBSBSBS",
+   "rounds": 4,
+   "minutes": 1052.9,
+   "median_gap_s": 60.3156,
+   "borrowed": {
+    "wstETH": 100.0
+   },
+   "wst_supplied": 139.19
+  },
+  {
+   "account": "0x21e9f6af91bd687a4856a7dbe4d7f59e9be275f2",
+   "sequence": "SBSBSB",
+   "rounds": 3,
+   "minutes": 673.7,
+   "median_gap_s": 60.336,
+   "borrowed": {
+    "WETH": 330.15,
+    "wstETH": 319.91
+   },
+   "wst_supplied": 530.49
+  },
+  {
+   "account": "0xb2bddc0901829cd53c30f33d134559d123b2f054",
+   "sequence": "SBBSBSBS",
+   "rounds": 3,
+   "minutes": 22.9,
+   "median_gap_s": 156.8328,
+   "borrowed": {
+    "WETH": 103.5
+   },
+   "wst_supplied": 100.4
+  }
+ ]
+}

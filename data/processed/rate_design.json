@@ -1,0 +1,239 @@
+{
+ "rmax_path": {
+  "aave_core": {
+   "first": 0.8480000000000001,
+   "first_date": "2023-02-01",
+   "last": 0.08099999999999999,
+   "max": 0.8480000000000001,
+   "min": 0.05,
+   "min_date": "2026-04-21",
+   "pre_shock": 0.08349999999999999,
+   "during": 0.05
+  },
+  "aave_lido": {
+   "first": 0.875,
+   "first_date": "2024-10-01",
+   "last": 0.1014,
+   "max": 0.8834,
+   "min": 0.1008,
+   "min_date": "2026-03-01",
+   "pre_shock": 0.1014,
+   "during": 0.1014
+  },
+  "spark": {
+   "first": 0.8480000000000001,
+   "first_date": "2023-06-01",
+   "last": 0.32152672940035143,
+   "max": 1.238,
+   "min": 0.32152672940035143,
+   "min_date": "2026-11-26",
+   "pre_shock": 1.221090564414138,
+   "during": 0.7730622373396827
+  }
+ },
+ "freeze": {
+  "aave_core": {
+   "days_u_ge_099": 13,
+   "days_u_ge_0995": 12,
+   "first_day_below_095": "2026-05-07",
+   "max_rb": 0.08349999998078218
+  },
+  "spark": {
+   "days_u_ge_099": 0,
+   "days_u_ge_0995": 0,
+   "first_day_below_095": "2026-04-19",
+   "max_rb": 0.6174396110219945
+  },
+  "aave_lido": {
+   "days_u_ge_099": 2,
+   "days_u_ge_0995": 2,
+   "first_day_below_095": "2026-04-20",
+   "max_rb": 0.10117884355716604
+  }
+ },
+ "tradeoff": {
+  "aave_core": {
+   "y": 0.02428282130559233,
+   "u_opt": 0.92,
+   "supply_before": 3013635.730196436,
+   "supply_after": 2682664.564248188,
+   "run_share": 0.10982454270499198,
+   "debt": 2682845.7794255,
+   "dD_needed": 214794.3803171669,
+   "loop_debt": 816049.1249730119,
+   "dD_over_loop_debt": 0.26321256128333026,
+   "grid": [
+    {
+     "r_max": 0.03,
+     "horizon_days": 2592.851728203074,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.05,
+     "horizon_days": 576.4161315822807,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.0835,
+     "horizon_days": 250.32932985104614,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.1,
+     "horizon_days": 195.77851306463927,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.2,
+     "horizon_days": 84.36168147236761,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.5,
+     "horizon_days": 31.160944616135602,
+     "liq_share_30d": 0.018293151153213175,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.75,
+     "horizon_days": 20.426410030570427,
+     "liq_share_30d": 0.6579783950724326,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 1.22,
+     "horizon_days": 12.397410459910498,
+     "liq_share_30d": 0.6672046425848159,
+     "liq_share_7d": 0.0
+    }
+   ]
+  },
+  "spark": {
+   "y": 0.02428282130559233,
+   "u_opt": 0.8999999999999999,
+   "supply_before": 252990.3378139408,
+   "supply_after": 232742.72040415736,
+   "run_share": 0.08003316484234413,
+   "debt": 221032.01368615977,
+   "dD_needed": 11563.565322418173,
+   "loop_debt": 211781.7907947784,
+   "dD_over_loop_debt": 0.054601319967227696,
+   "grid": [
+    {
+     "r_max": 0.03,
+     "horizon_days": 975.1034931726465,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.05,
+     "horizon_days": 216.774980733848,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.0835,
+     "horizon_days": 94.14229179641116,
+     "liq_share_30d": 0.024467828070058366,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.1,
+     "horizon_days": 73.62716112956407,
+     "liq_share_30d": 0.024467828070058366,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.2,
+     "horizon_days": 31.726214576347353,
+     "liq_share_30d": 0.024467828070058366,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.5,
+     "horizon_days": 11.718813542342831,
+     "liq_share_30d": 0.2748500129429519,
+     "liq_share_7d": 0.024467828070058366
+    },
+    {
+     "r_max": 0.75,
+     "horizon_days": 7.681836781152813,
+     "liq_share_30d": 0.6035434310502467,
+     "liq_share_7d": 0.024467828070058366
+    },
+    {
+     "r_max": 1.22,
+     "horizon_days": 4.662340740221083,
+     "liq_share_30d": 0.8066061388685921,
+     "liq_share_7d": 0.14547200634987367
+    }
+   ]
+  },
+  "aave_lido": {
+   "y": 0.02428282130559233,
+   "u_opt": 0.92,
+   "supply_before": 34392.4068086126,
+   "supply_after": 30088.627348340713,
+   "run_share": 0.12513748991809803,
+   "debt": 30083.813822251537,
+   "dD_needed": 2402.27666177808,
+   "loop_debt": 31116.62506520557,
+   "dD_over_loop_debt": 0.07720235265694966,
+   "grid": [
+    {
+     "r_max": 0.03,
+     "horizon_days": 1909.7575556141817,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.05,
+     "horizon_days": 424.5576600055174,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.0835,
+     "horizon_days": 184.3793549298656,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.1,
+     "horizon_days": 144.20010619397107,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.2,
+     "horizon_days": 62.13635621494848,
+     "liq_share_30d": 0.0,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.5,
+     "horizon_days": 22.95150500641322,
+     "liq_share_30d": 0.7184589280218224,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 0.75,
+     "horizon_days": 15.04501413082728,
+     "liq_share_30d": 0.8003821270620308,
+     "liq_share_7d": 0.0
+    },
+    {
+     "r_max": 1.22,
+     "horizon_days": 9.131277364738704,
+     "liq_share_30d": 0.879731588864062,
+     "liq_share_7d": 0.027282386317929275
+    }
+   ]
+  }
+ }
+}
