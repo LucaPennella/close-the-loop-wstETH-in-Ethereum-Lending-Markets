@@ -69,7 +69,7 @@ def snapshot(day):
     return rec
 
 if __name__ == "__main__":
-    start = dt.date(2022, 3, 20)  # Multicall3 deployment; earlier days handled by 05b (stEthPerToken only)
+    start = dt.date(2022, 3, 20)  # first day with Multicall3 deployed
     end = dt.date(2026, 11, 26)
     have = set()
     if os.path.exists(OUT):

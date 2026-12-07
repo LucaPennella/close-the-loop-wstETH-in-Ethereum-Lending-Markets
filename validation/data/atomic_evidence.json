@@ -1,0 +1,263 @@
+{
+ "aave_core": {
+  "gross_supply_wst": 51483051.73510962,
+  "atomic_groups": 5452,
+  "atomic_share": 0.7315968601121583,
+  "any": {
+   "share_of_gross": 0.7315968601121583,
+   "n": 5452,
+   "E2_share_of_gross": 0.049324592422664126,
+   "E2_share_within": 0.06742045395752842,
+   "label_mix_within": {
+    "acquired_in_tx": 0.0674,
+    "migration_refi": 0.037,
+    "own_funds": 0.0049,
+    "unresolved": 0.8907
+   },
+   "source_mix_within": {
+    "mint": 0.033705822388293484,
+    "amm": 0.01863247825902223,
+    "own": 0.006288469743097155,
+    "lending": 0.051405411516370986,
+    "venue_withdrawal": 0.007534099762780179,
+    "fluid_ambiguous": 0.017350646454359075,
+    "other": 0.0023339494359949746,
+    "unprobed": 0.00018144749243231628
+   }
+  },
+  "rho_ge_0.5": {
+   "share_of_gross": 0.6228710250127184,
+   "n": 4159,
+   "E2_share_of_gross": 0.031951021717601946,
+   "E2_share_within": 0.051296368645418276,
+   "label_mix_within": {
+    "acquired_in_tx": 0.0513,
+    "migration_refi": 0.0427,
+    "own_funds": 0.0022,
+    "unresolved": 0.9038
+   },
+   "source_mix_within": {
+    "mint": 0.02898023834533547,
+    "amm": 0.01948114913008515,
+    "own": 0.003739750661529991,
+    "lending": 0.03358330511705439,
+    "venue_withdrawal": 0.008849011488900453,
+    "fluid_ambiguous": 0.001833276966569294,
+    "other": 0.0019607979811766918,
+    "unprobed": 0.0001619935552492759
+   }
+  },
+  "rho_ge_0.9": {
+   "share_of_gross": 0.5761966064153086,
+   "n": 1603,
+   "E2_share_of_gross": 0.015512500064292284,
+   "E2_share_within": 0.026922234340809793,
+   "label_mix_within": {
+    "acquired_in_tx": 0.0269,
+    "migration_refi": 0.0115,
+    "own_funds": 0.0011,
+    "unresolved": 0.9605
+   },
+   "source_mix_within": {
+    "mint": 0.013749877589929706,
+    "amm": 0.013228118382916909,
+    "own": 0.0015998916620301278,
+    "lending": 0.009594740774612434,
+    "venue_withdrawal": 0.001958431927380041,
+    "fluid_ambiguous": 0.001791186549559851,
+    "other": 0.00025853534035054446,
+    "unprobed": 7.186062343698229e-05
+   }
+  },
+  "top1_beneficiary_share_of_atomic": 0.4083811396612956,
+  "top10_beneficiary_share_of_atomic": 0.8799049897019107,
+  "top10_beneficiaries": [
+   "0xfccc10ad36a653c34f12a2e15bbbd7a7c9de275c",
+   "0x80bf7db69556d9521c03461978b8fc731dbbd4e4",
+   "0x9600a48ed0f931d0c422d574e3275a90d8b22745",
+   "0xb8a451107a9f87fde481d4d686247d6e43ed715e",
+   "0x893aa69fbaa1ee81b536f0fbe3a3453e86290080",
+   "0x787c116dd18e708c83ddeed2a585c59b66f0af1b",
+   "0x8978e3d84a3afb5e2379f6f11da0a0a132257357",
+   "0x33333aea097c193e66081e930c33020272b33333",
+   "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+   "0x145d85495fbdd8540e4f2f45b29c347007cb9d23"
+  ],
+  "atomic_excl_top10_share_of_gross_excl_top10": 0.25402338882873443,
+  "atomic_tx_share_events": 0.10082106664694135
+ },
+ "spark": {
+  "gross_supply_wst": 12702625.016858637,
+  "atomic_groups": 2120,
+  "atomic_share": 0.39237420987397026,
+  "any": {
+   "share_of_gross": 0.39237420987397026,
+   "n": 2120,
+   "E2_share_of_gross": 0.10957279794458481,
+   "E2_share_within": 0.2792558613365016,
+   "label_mix_within": {
+    "acquired_in_tx": 0.2793,
+    "migration_refi": 0.2568,
+    "own_funds": 0.03,
+    "unresolved": 0.4339
+   },
+   "source_mix_within": {
+    "mint": 0.12679844375240185,
+    "amm": 0.031826687946795704,
+    "own": 0.03260342233163036,
+    "lending": 0.272000492250681,
+    "venue_withdrawal": 0.06848709021109109,
+    "fluid_ambiguous": 0.03461203620801598,
+    "other": 0.01161863304858379,
+    "unprobed": 0.0014896512333640037
+   }
+  },
+  "rho_ge_0.5": {
+   "share_of_gross": 0.1413919214132466,
+   "n": 1842,
+   "E2_share_of_gross": 0.025861393283597482,
+   "E2_share_within": 0.18290573481926387,
+   "label_mix_within": {
+    "acquired_in_tx": 0.1829,
+    "migration_refi": 0.6641,
+    "own_funds": 0.0834,
+    "unresolved": 0.0696
+   },
+   "source_mix_within": {
+    "mint": 0.14769783853381546,
+    "amm": 0.028227254313406162,
+    "own": 0.09047460420532577,
+    "lending": 0.47093803768524856,
+    "venue_withdrawal": 0.19005118609677882,
+    "fluid_ambiguous": 0.015322073394376554,
+    "other": 0.031878501137752056,
+    "unprobed": 0.004132346902391889
+   }
+  },
+  "rho_ge_0.9": {
+   "share_of_gross": 0.03435679579102741,
+   "n": 676,
+   "E2_share_of_gross": 0.016149719257874458,
+   "E2_share_within": 0.4700589471760957,
+   "label_mix_within": {
+    "acquired_in_tx": 0.4701,
+    "migration_refi": 0.3386,
+    "own_funds": 0.1461,
+    "unresolved": 0.0453
+   },
+   "source_mix_within": {
+    "mint": 0.3738833015069962,
+    "amm": 0.08180824086620243,
+    "own": 0.17187618767320198,
+    "lending": 0.3002832845419075,
+    "venue_withdrawal": 0.03171591545669709,
+    "fluid_ambiguous": 0.02359088870433642,
+    "other": 0.0027230718394278893,
+    "unprobed": 0.0022781458161482944
+   }
+  },
+  "top1_beneficiary_share_of_atomic": 0.6455978712924114,
+  "top10_beneficiary_share_of_atomic": 0.936222577440827,
+  "top10_beneficiaries": [
+   "0x9600a48ed0f931d0c422d574e3275a90d8b22745",
+   "0xb8a451107a9f87fde481d4d686247d6e43ed715e",
+   "0x3883d8cdcdda03784908cfa2f34ed2cf1604e4d7",
+   "0x5ae0e44de96885702bd99a6914751c952d284938",
+   "0xb745b681db7b2d254e8c98624bef13681305cad9",
+   "0x6967cef6ff12397c9c760e031b793153139f7a25",
+   "0xf0bb20865277abd641a307ece5ee04e79073416c",
+   "0xd73244e51c01b730644b540fd5f099dc932321a8",
+   "0xd1781818f7f30b68155fec7d31f812abe7b00be9",
+   "0x17f2e719727f974b961c00a77f72d575d879d96a"
+  ],
+  "atomic_excl_top10_share_of_gross_excl_top10": 0.039773615874311004,
+  "atomic_tx_share_events": 0.19861345325089003
+ },
+ "aave_lido": {
+  "gross_supply_wst": 3686178.390718374,
+  "atomic_groups": 1428,
+  "atomic_share": 0.5940321032129523,
+  "any": {
+   "share_of_gross": 0.5940321032129523,
+   "n": 1428,
+   "E2_share_of_gross": 0.0700172590044741,
+   "E2_share_within": 0.11786780314695194,
+   "label_mix_within": {
+    "acquired_in_tx": 0.1179,
+    "migration_refi": 0.1776,
+    "own_funds": 0.005,
+    "unresolved": 0.6996
+   },
+   "source_mix_within": {
+    "mint": 0.0673094633927152,
+    "amm": 0.02034963377482072,
+    "own": 0.005073794416015585,
+    "lending": 0.22603466467315708,
+    "venue_withdrawal": 0.07391905697831645,
+    "fluid_ambiguous": 0.008572034196469947,
+    "other": 0.0001015409492345433,
+    "unprobed": 0.000765206212143036
+   }
+  },
+  "rho_ge_0.5": {
+   "share_of_gross": 0.12814783412485392,
+   "n": 1315,
+   "E2_share_of_gross": 0.04038804538666955,
+   "E2_share_within": 0.3151676004708721,
+   "label_mix_within": {
+    "acquired_in_tx": 0.3152,
+    "migration_refi": 0.6,
+    "own_funds": 0.0113,
+    "unresolved": 0.0736
+   },
+   "source_mix_within": {
+    "mint": 0.2113876405433505,
+    "amm": 0.09225672635696275,
+    "own": 0.014626570585320227,
+    "lending": 0.2612297286938125,
+    "venue_withdrawal": 0.33938279397072946,
+    "fluid_ambiguous": 0.028182751177384356,
+    "other": 0.00022390852057186408,
+    "unprobed": 0.003547130224207077
+   }
+  },
+  "rho_ge_0.9": {
+   "share_of_gross": 0.07532055247877728,
+   "n": 671,
+   "E2_share_of_gross": 0.03158228677013443,
+   "E2_share_within": 0.4193050333643426,
+   "label_mix_within": {
+    "acquired_in_tx": 0.4193,
+    "migration_refi": 0.4515,
+    "own_funds": 0.017,
+    "unresolved": 0.1122
+   },
+   "source_mix_within": {
+    "mint": 0.30347908533762646,
+    "amm": 0.11572915728990436,
+    "own": 0.017836898477668058,
+    "lending": 0.15708228476348404,
+    "venue_withdrawal": 0.2948727595205425,
+    "fluid_ambiguous": 0.04132535574831635,
+    "other": 0.0003571119571011456,
+    "unprobed": 0.004555617989295011
+   }
+  },
+  "top1_beneficiary_share_of_atomic": 0.583142951278006,
+  "top10_beneficiary_share_of_atomic": 0.9395275001769392,
+  "top10_beneficiaries": [
+   "0x9600a48ed0f931d0c422d574e3275a90d8b22745",
+   "0xe08d97e151473a848c3d9ca3f323cb720472d015",
+   "0xb8a451107a9f87fde481d4d686247d6e43ed715e",
+   "0x4f962bb0ea0785c539f8ab52a17f1f873ddc355f",
+   "0x07833eadf87cd3079da281395f2fba24b61f90f7",
+   "0xcfd23170c2a4fdff9b03493056d71aa275468fe8",
+   "0xcfcce06af0ee209dfa340247199057fe619c98c9",
+   "0x53fea863844e05ba1e9559b2d3dc9eae74ffa77f",
+   "0xef417fce1883c6653e7dc6af7c6f85ccde84aa09",
+   "0xaa361533bf9052ae326d967c2825f271058c3d2a"
+  ],
+  "atomic_excl_top10_share_of_gross_excl_top10": 0.08164379046886688,
+  "atomic_tx_share_events": 0.09090330383856388
+ }
+}

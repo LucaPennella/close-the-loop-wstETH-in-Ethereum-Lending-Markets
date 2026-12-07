@@ -1,0 +1,41 @@
+{
+ "aave_core": {
+  "wst_all_t0": 1383260.327128675,
+  "wst_all_t1": 612780.1050132576,
+  "wst_loop_t0": 507674.6393613703,
+  "wst_loop_t1": 93645.87782737362,
+  "n_loop_t0": 223,
+  "n_loop_t1": 193,
+  "rb_max_apr18_may18": 0.08349999998078218,
+  "days_neg_carry_apr18_may18": 19
+ },
+ "spark": {
+  "wst_all_t0": 465492.3786494189,
+  "wst_all_t1": 746639.5530333419,
+  "wst_loop_t0": 200264.11189890435,
+  "wst_loop_t1": 330401.91670738754,
+  "n_loop_t0": 58,
+  "n_loop_t1": 67,
+  "rb_max_apr18_may18": 0.6174396110219945,
+  "days_neg_carry_apr18_may18": 4
+ },
+ "aave_lido": {
+  "wst_all_t0": 98516.10626854168,
+  "wst_all_t1": 50996.86630264858,
+  "wst_loop_t0": 27895.643766927606,
+  "wst_loop_t1": 15016.984490043516,
+  "n_loop_t0": 67,
+  "n_loop_t1": 58,
+  "rb_max_apr18_may18": 0.10117884355716604,
+  "days_neg_carry_apr18_may18": 9
+ },
+ "core_to_spark": {
+  "n_addresses": 3,
+  "core_loop_wst_t0": 319583.2923961822,
+  "core_wst_t1": 5569.392500044259,
+  "spark_wst_t1": 156161.48596724326,
+  "spark_wst_t0": 13811.30551781389
+ },
+ "core_loop_t0_top5_share": 0.9349718778833221,
+ "core_loop_reduction_by_top5_reducers_share": 0.9604994413431814
+}

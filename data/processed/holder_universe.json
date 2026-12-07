@@ -1,0 +1,25 @@
+{
+ "rule": {
+  "min_supply": 100000,
+  "threshold": 0.01,
+  "first_month": "2021-12-01",
+  "last_month": "2026-11-26"
+ },
+ "n_selected": 79,
+ "n_contracts": 45,
+ "n_eoa": 34,
+ "coverage_min": 0.7319635904831677,
+ "coverage_median": 0.8492425701982421,
+ "coverage_end": 0.7540994005281862,
+ "n_addresses_ever_positive": 80117,
+ "by_category_end": {
+  "Bridges": 0.0325,
+  "DEX liquidity": 0.0001,
+  "EOA (no public tag)": 0.0407,
+  "EOA (tagged)": 0.0029,
+  "Lending (Aave/Spark)": 0.5542,
+  "Lending/CDP (other)": 0.1045,
+  "Multisig & custody wallets": 0.0098,
+  "Restaking & yield vaults": 0.0094
+ }
+}

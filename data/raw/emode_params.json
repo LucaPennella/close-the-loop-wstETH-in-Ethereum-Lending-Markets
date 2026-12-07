@@ -1,0 +1,1278 @@
+[
+{
+"pool": "aave_core",
+"date": "2023-02-01",
+"block": 16530239,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-03-01",
+"block": 16730070,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-04-01",
+"block": 16950599,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-05-01",
+"block": 17162278,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-06-01",
+"block": 17382265,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-07-01",
+"block": 17595498,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-08-01",
+"block": 17816439,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-09-01",
+"block": 18037983,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-10-01",
+"block": 18251958,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-11-01",
+"block": 18473542,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2023-12-01",
+"block": 18687854,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-01-01",
+"block": 18908878,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-02-01",
+"block": 19129886,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-03-01",
+"block": 19336620,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-04-01",
+"block": 19557302,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-05-01",
+"block": 19771560,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-06-01",
+"block": 19993261,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-07-01",
+"block": 20207941,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-08-01",
+"block": 20429973,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-09-01",
+"block": 20651992,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-10-01",
+"block": 20866917,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-11-01",
+"block": 21089068,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2024-12-01",
+"block": 21303932,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-01-01",
+"block": 21525889,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-02-01",
+"block": 21747947,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-03-01",
+"block": 21948291,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-04-01",
+"block": 22170334,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-05-01",
+"block": 22385276,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-06-01",
+"block": 22606135,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-07-01",
+"block": 22820670,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-08-01",
+"block": 23042515,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-09-01",
+"block": 23264540,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-10-01",
+"block": 23479241,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-11-01",
+"block": 23700768,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2025-12-01",
+"block": 23914910,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-01-01",
+"block": 24136059,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-02-01",
+"block": 24358285,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-03-01",
+"block": 24558875,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-04-01",
+"block": 24781032,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-05-01",
+"block": 24996364,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-06-01",
+"block": 25218800,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-07-01",
+"block": 25433929,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-08-01",
+"block": 25656286,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-09-01",
+"block": 25878707,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-10-01",
+"block": 26093740,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_core",
+"date": "2026-11-01",
+"block": 26316192,
+"cat1": {
+"ltv": 0.93,
+"lt": 0.95,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "spark",
+"date": "2023-05-15",
+"block": 17261521,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-06-01",
+"block": 17382265,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-07-01",
+"block": 17595498,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-08-01",
+"block": 17816439,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-09-01",
+"block": 18037983,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-10-01",
+"block": 18251958,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-11-01",
+"block": 18473542,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2023-12-01",
+"block": 18687854,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-01-01",
+"block": 18908878,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-02-01",
+"block": 19129886,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-03-01",
+"block": 19336620,
+"cat1": {
+"ltv": 0.9,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-04-01",
+"block": 19557302,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-05-01",
+"block": 19771560,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-06-01",
+"block": 19993261,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-07-01",
+"block": 20207941,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-08-01",
+"block": 20429973,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-09-01",
+"block": 20651992,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-10-01",
+"block": 20866917,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-11-01",
+"block": 21089068,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2024-12-01",
+"block": 21303932,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-01-01",
+"block": 21525889,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-02-01",
+"block": 21747947,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-03-01",
+"block": 21948291,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-04-01",
+"block": 22170334,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-05-01",
+"block": 22385276,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-06-01",
+"block": 22606135,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-07-01",
+"block": 22820670,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-08-01",
+"block": 23042515,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-09-01",
+"block": 23264540,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-10-01",
+"block": 23479241,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-11-01",
+"block": 23700768,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2025-12-01",
+"block": 23914910,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-01-01",
+"block": 24136059,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-02-01",
+"block": 24358285,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-03-01",
+"block": 24558875,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-04-01",
+"block": 24781032,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-05-01",
+"block": 24996364,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-06-01",
+"block": 25218800,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-07-01",
+"block": 25433929,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-08-01",
+"block": 25656286,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-09-01",
+"block": 25878707,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-10-01",
+"block": 26093740,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "spark",
+"date": "2026-11-01",
+"block": 26316192,
+"cat1": {
+"ltv": 0.92,
+"lt": 0.93,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2024-09-15",
+"block": 20752285,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2024-10-01",
+"block": 20866917,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryData"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2024-11-01",
+"block": 21089068,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2024-12-01",
+"block": 21303932,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-01-01",
+"block": 21525889,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-02-01",
+"block": 21747947,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-03-01",
+"block": 21948291,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-04-01",
+"block": 22170334,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-05-01",
+"block": 22385276,
+"cat1": {
+"ltv": 0.935,
+"lt": 0.955,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-06-01",
+"block": 22606135,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-07-01",
+"block": 22820670,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-08-01",
+"block": 23042515,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-09-01",
+"block": 23264540,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-10-01",
+"block": 23479241,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-11-01",
+"block": 23700768,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2025-12-01",
+"block": 23914910,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-01-01",
+"block": 24136059,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-02-01",
+"block": 24358285,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-03-01",
+"block": 24558875,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-04-01",
+"block": 24781032,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-05-01",
+"block": 24996364,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-06-01",
+"block": 25218800,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-07-01",
+"block": 25433929,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-08-01",
+"block": 25656286,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-09-01",
+"block": 25878707,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-10-01",
+"block": 26093740,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+},
+{
+"pool": "aave_lido",
+"date": "2026-11-01",
+"block": 26316192,
+"cat1": {
+"ltv": 0.95,
+"lt": 0.965,
+"lb": 1.01,
+"getter": "getEModeCategoryCollateralConfig"
+}
+}
+]

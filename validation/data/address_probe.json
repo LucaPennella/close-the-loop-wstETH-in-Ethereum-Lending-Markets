@@ -1,0 +1,6632 @@
+{
+"0xbbbbbbbbbb9cc5e90e3b3af64bdaf62c37eeffcb": {
+"code_len": 15623,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xcba28b38103307ec8da98377fff9816c164f9afa"
+},
+"0xed0c6079229e2d407672a117c22b62064f4a4312": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0000000000000000000000000000000000000000": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb99a2c4c1c4f1fc27150681b740396f6ce1cbcf5": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xba12222222228d8ba445958a75a0704d566bf2c8": {
+"code_len": 24512,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x52aa899454998be5b000ad077a46bbe360f4e497": {
+"code_len": 4462,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x109830a1aaad605bbf02a9dfa7b0b92ec2fb7daa": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x78e96be52e38b3fc3445a2ed34a6e586ffab9631": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x893aa69fbaa1ee81b536f0fbe3a3453e86290080": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x551d155760ae96050439ad24ae98a96c765d761b": {
+"code_len": 5819,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x2225dabffc7f862c99477381e971e8b1fdab467e"
+},
+"0x3c9ea5c4fec2a77e23dd82539f4414266fe8f757": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7d6149ad9a573a6e2ca6ebf7d4897c1b766841b4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xacb7027f271b03b502d65feba617a0d817d62b8e": {
+"code_len": 1159,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xd6889f307be1b83bb355d5da7d4478fb0d2af547"
+},
+"0xc6badce2f5e10db90d74dbe023768259ec4699c7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4353e2df4e3444e97e20b2bda165bdd9a23913ab": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd85351181b3f264ee0fdfa94518464d7c3defada": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd007058e9b58e74c33c6bf6fbcd38baab813cbb6": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd4584bf988c9e8994688b56484e2f74ceaeefb20": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf20b338752976878754518183873602902360704": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x90c983dc732e65db6177638f0125914787b8cb78": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xee2826453a4fd5afeb7ceffeef3ffa2320081268": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2178e1d614fefb2b304db58f07116d89f948fda1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf42bcfd3dd5fcdd984d24fd2787383195c7f2b51": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xeb2a1125f1e14822d0708464b795baad6b9038ce": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x59a661f1c909ca13ba3e9114bfdd81e5a420705d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x80e242bb174ceae4dc8ebb3aa39502ad7dbb2e1e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xeaa7723633cf598e872d611f5ec50a45b65cbc72": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x171c53d55b1bcb725f660677d9e8bad7fd084282": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x96f49d0e9724dfd8780fa667ac37a993f005cb94": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3a0dc3fc4b84e2427ced214c9ce858ea218e97d9": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdde0d6e90bfb74f1dc8ea070cfd0c0180c03ad16": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa17581a9e3356d9a858b789d68b4d866e593ae94": {
+"code_len": 1878,
+"name": "Compound WETH",
+"symbol": "cWETHv3",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb6569cf7c07921438349489ff7cc1e5fa9825514": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb282081b2681ba4eb2899c2722eeef0a98515b98": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfb78aa8f38843629e89951d9db6fdc398d75e0a3": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8c96fcb2f061ee180b1bf967b93874919a8509f6": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x81d0ac9a5f91188074fd753a03885162bec74246": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xaa1582084c4f588ef9be86f5ea1a919f86a3ee57": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x54b338e6cfd605dad2264b96b0a730fb2bdca9e4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x26ad4f84cd20102c4a7fb9d14bd2661a0d66f96d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfe99cc4664a939f826dbeb545c1aad4c89ee737a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x55ea3e38fa0aa495b205fe45641a44ccc1c3df26": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8fe1b1843947e6cd82a6a6f3bb9d7042651d31ce": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x466a682931825f320f0327f65ed1607939f57501": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb27d688ac06a441c005657971b11521e80cdce98": {
+"code_len": 1362,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x268448f31594f4636d03cbb4e813b94801e47643": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x763bf487d386afbf9c476e047d37b74636b9e831": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7c697d6cff279f3f9c2401d0ea2ac7e7ede0e2c3": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8b947f974618af6b3e63b7a942ef02d505ad8564": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0c883bacaf927076c702fd580505275be44fb63e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0f1dfef1a40557d279d0de6e49ab306891a638b8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2735a560ca4a5ec14776a2cef36280f17a980cd2": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7a57d62b1217ce5685e26c333741e61b99233e65": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa976ea51b9ba3232706af125a92e32788dc08ddc": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe84a061897afc2e7ff5fb7e3686717c528617487": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdf2609ec3d2e07a79d2e25e52960e75250bd9aaa": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x64b6ebe0a55244f09dfb1e46fe59b74ab94f8be1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xca686974913389d42f3c5f61010503daccdb487a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5ffcdb28b8cc958afe052947d43cb6af04833c37": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x362208b5c0364e9100003192fca06647d4db6ec7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0c3a3b04b139411fc851cefce19fdda32e499074": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x250893ca4ba5d05626c785e8da758026928fcd24": {
+"code_len": 2115,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa923b13270f8622b5d5960634200dc4302b7611e": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcd40532686b94abc88b06b9705aacbc14c8364d6": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x04b35d8eb17729b2c4a4224d07727e2f71283b73": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7b1054f56374178550a0d121635d155e83acd18f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6761826e71fa2f47fbd2db2eb9f94fbbd49a9e8a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0eb1c92f9f5ec9d817968afddb4b46c564cdedbe": {
+"code_len": 23074,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x29c97b183ec6776ecd6975050c00862f930171a1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x56aa33f20e25baa99e916c91abb4f59ae72491e0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x31078100f05988e15407aac745fcd141f9440475": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x459b6dd8eafa6ada530380b9bb0c56b2ea34ec9f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6231bd0147ca6d052b833183037b04cfb2090e5c": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x78223608421009f6bf0a22341a00b22e926d17fd": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcc3cf78f55b8a351e6cc84b7a565b9cc53273359": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1f2f10d1c40777ae1da742455c65828ff36df387": {
+"code_len": 13835,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe5379345675132653bd303030c6e456034ed1961": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x741aa7cfb2c7bf2a1e7d4da2e3df6a56ca4131f3": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4c09dd7c598b12c781c4b5d74d245a1784a2e148": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x10cd5fbe1b404b7e19ef964b63939907bdaf42e2": {
+"code_len": 3462,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbbe3188a1e6bfe7874f069a9164a923725b8bd68": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x488b99c4a94bb0027791e8e0eeb421187ec9a487": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1778767436111ec0adb10f9ba4f51a329d0e7770": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xeb2993a4e44291da4020102f6d2ed8d14b1cca4c": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc77c6375e9fd581701425a6fb70bf371fb1cba28": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcaf1943ce973c1de423fe6e9f1a255049e51666e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc98b5ef1ab3587e2c53013c822252578b9a056e2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x06c05fbac28826fa24b5fe806f239277d8b5a9fd": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf6e2efdf175e7a91c8847dade42f2d39a9ae57d4": {
+"code_len": 366,
+"name": "EVK Vault ewstETH-1",
+"symbol": "ewstETH-1",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"owner": null
+},
+"0xd8495b95a3a6a85f4e3baa003e8b7ed1ed85562d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2442778ba8384e618f61d13c4c6f52c6d671064a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd553294b42bdfeb49d8f5a64e8b2d3a65fc673a9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x43fc188f003e444e9e538189fc675acdfb8f5d12": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfd1043098584cbc763f4d2460aecb94dd4b6fee3": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe637b85b0649e2b4477663e1d219611d1aa3c64c": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8be46b25d59616e594f0a9e20147fb14c1b989d9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf7462251c14d2fb83c7ab96367a7985423c83010": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3883d8cdcdda03784908cfa2f34ed2cf1604e4d7": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x70ac8647e2ef008cb54db8e55657bced850c5032": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x65a395e080d2b0f35bb335ba80e13eb5c5c721c8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb801f83c0212a714660469e62903057aea18e386": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7b6520b6a7500ae011faa035337a07c8ec3135ec": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x54e324219979c0d1e9a895122edaaaa3c02cb6b4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd09f16830172e6073e8e5ee5053f35010f1c7d7a": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7099c7d7fca074062a0fc593a35f788605bcad6e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8e085e7b35f9c4b069317e84b800e59ae93bda37": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2326d4fb2737666dda96bd6314e3d4418246cfe8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x989b96317735d70a7762bf96c034b203713aae18": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x685a76306aa3e81f3096c7db225cf19fa4794e96": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xffefa70b6deaab975ef15a6474ce9c4214d82b02": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x58e70d8bed174643fb5f177e3f0ab2cfe689487d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1818df31ba57658f7a9e1ea15ebbfa989cca4945": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x449be7d5da3415cc23576d13ed56ea0f24947095": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbbadf18cabc1a64d2fdfa4a4886c92900a2a8860": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x77fc6e36d82010b2263b76959720e9ee2c947467": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd0b8dfcf9da999db981a60a8da6584e8e52b757c": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7ef216afdf22d1b336169a0c4bb7b5a531d1e528": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x67c89126fb7e793a2fac54e0c4bd8baa53395767": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x916792f7734089470de27297903bed8a4630b26d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1df0bae09402cb59132c1db349df882d01ca8ee9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc08b70ac00ad893686353413d9a83eb11151e802": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x453afe7c8149b1b1e6582094ca54c7588282f1c8": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb267bbd1c3b0ceafd7e240b192d56c94353b9cfc": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd07993c6cb9692a71522baf970a31069034df2b0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x390cff8f9495ba93b5c8846468e2398f878b6249": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x35d482d0bbbb1c2f25d9b12f234883f3224f3198": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe009367f3892dc4902f94f9a4639917d0a03b616": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x732b8e1c64b38df2363ae575f835d3c64264a1d2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0ea129c1bdb8f8aba308bec6214357988dbc3ff2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x31edf87a0c5337682a1601e81232e9e065e35d53": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x181cb55f872450d16ae858d532b4e35e50eaa76d": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x160f6ef9fcdde6ff3febc7a57edbfd476a8aab5b": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x33eecc48943aaeabb5328a25ff28eb85f67945c2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xee6a16d8c3f33d920865a69508339174aba98f05": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x28355886a65848488cf0a3646fca395db0a762b1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1f0df950095269c602eaa46d91e664e7c2b3770f": {
+"code_len": 2104,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x485c07c5516315881c732c90122ba4de3f356180": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9fdc62037b2086a7f8a03033c080c632aaaecafe": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0685c5aed38f038d984e8dc7dc8ad8783f166f35": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x462a336dcac6eaf544106266914caa5a18b831d0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1676d23711186076fa74aa53511dda750a1f0d9a": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7aa61e5fdef15599d2e8cba9b8900d2152e3d3e9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x307111465e4cedd89fa28b9768981b8768a3cabe": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9c094c30a7d75346ff1c61c4f494a54fd2556793": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe831c8903de820137c13681e78a5780afddf7697": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x85cb649808e0c701715c9d2f67266fdcfa6c0d6f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9d6c8a347cac83811a107f0dc749f31d21f76f75": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x340172399aeab8e9f5063352da7151917e9d9d7d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6555e1cc97d3cba6eaddebbcd7ca51d75771e0b8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb5c98c0d2861d39c538aff4e87cee946ffa1adf4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd275e5cb559d6dc236a5f8002a5f0b4c8e610701": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdd647ce113505b34c62412d2a804ce1bfbcfc737": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb358d05dd5cef0e826bf64e17ad30c57fa9d547e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9cbf099ff424979439dfba03f00b5961784c06ce": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xaf06acfd1bd492b913d5807d562e4fc3a6343c4e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6967cef6ff12397c9c760e031b793153139f7a25": {
+"code_len": 327,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8cd2ce0bd6d8747a1c35c09e73edbf4f0c76953d"
+},
+"0xfb94d3404c1d3d9d6f08f79e58041d5ea95accfa": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xac0168b4fd7427bfd616e3a47fc05dd8175d5b64": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xea8d287e23f1e005fa8bd3c9d1efae2c726db9a4": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7bc0146115c29168c9ca25086e42c2b50c3c8768": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x159c1fcc4aa34ffcd0cb9e5a6d34051a82c119b0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8e97fb595308be429e22f1e859e4620a2545d1fe": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x684566c9ffcac7f6a04c3a9997000d2d58c00824": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x41d72e209e95a118bff34be653486625fd4c8041": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x40f6876c2f349a203c7d180a9aafeedb4607399e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x00a2913501c4b09b92b825dc8a2937efdad9953b": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf929122994e177079c924631ba13fb280f5cd1f9": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x49d899a11f6aec206b10dde7dcd47754459f2ef7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa740c1d26d690a34223b06d41b1268b2d0d7b5b6": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x74b3691ebc3fb083e36065a1986d6c490b13e95a": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0ac47b271bdfa48d198934e61ad25ff6b1183bf8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x691cb02bf62a0bb2397bfae9a55f7380d415fff2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x849d52316331967b6ff1198e5e32a0eb168d039d": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6f652411609aca8370faf57b98b5b3a7c171723d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfcba81c19b20d2f2d7cea6e10647803ede7697c0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0a9bcc2bcf64cc9d00fad79bb3ab6fd1966aaac9": {
+"code_len": 23,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x08d49c032f268d3ac4265d1909c28dfaab440040": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2a7a1c05f0c6954a39e3e47d5d6eb057f798e797": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa53a13a80d72a855481de5211e7654fabdfe3526": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x39d787fdf7384597c7208644dbb6fda1cca4ebdf": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x33513e1c1a18b13e865fe9f187f105c46dede83b": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4370e48e610d2e02d3d091a9d79c8eb9a54c5b1c": {
+"code_len": 21061,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbebcf4b70935f029697f39f66f4e5cea315128c3": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xef417fce1883c6653e7dc6af7c6f85ccde84aa09": {
+"code_len": 7514,
+"name": "Golden Goose Vault",
+"symbol": "GG",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0000000000000000000000000000000000000000"
+},
+"0x99fd1378ca799ed6772fe7bcdc9b30b389518962": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x19253228af13d221b8dd58fc24d63df63201401a": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05"
+},
+"0x405732f63ecf75ea199039689def3428160cd40f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc08b122fb1057149f55d49d3d5cea0d083b37ffb": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4ee79e19c9c398e364d135f01b25dccc0473047c": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x334f889fbc9884a1d6acfb50dfc57213589f7d13": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0863b4b79d561d328e96c7b5b78c8c884f0dead4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x90f497ec9b3118498bf49b68d20ed2da9dd746f7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcec257706c9c6927b7a1fe565b43dcea3bffdf1b": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbce6c8da74c37dff24b45bafbe8001371dead223": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x85ef1421ffba54fd649f9989bb2f61b4e62ff102": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5de64f9503064344db3202d95ceb73c420dccd57": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6c413690c19cfc80c3db3211c80993bf642c6456": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x733c33339684f38c8aada0434751611e168255c4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7b384b796293f33be4fa32cf5f4698bfa2f0233c": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x000000000035b5e5ad9019092c665357240f594e": {
+"code_len": 169,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x00000000003b3cc22af3ae1eac0440bcee416b40": {
+"code_len": 10611,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x00000000032962b51589768828ad878876299e14": {
+"code_len": 10413,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x005c78a48b482c1733c7cf958e65d90d3d40554b": {
+"code_len": 5811,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbc841b0de0b93205e912cfbbd1d0c160a1ec6f00"
+},
+"0x030ba81f1c18d280636f32af80b9aad02cf0854e": {
+"code_len": 1779,
+"name": "Aave interest bearing WETH",
+"symbol": "aWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x03f911aedc25c770e701b8f563e8102cfacd62c0": {
+"code_len": 2968,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x05388597f917831e5d7099413769b253ca3a0b2b": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x06c7cc2972e114b2535845078089888a83f0fb4d": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xd211a02a0adde56bb7f9700f49d4ba832adc7ddf"
+},
+"0x07833eadf87cd3079da281395f2fba24b61f90f7": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x261090afe1e7305474f4e3eefcaca9964ebffff5"
+},
+"0x0889e9327b98d7d1be3c301a4585ff3330502c9a": {
+"code_len": 23619,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x097ebb23e34ff81ae90163179d84fc37dd91a35c": {
+"code_len": 438,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0aedebf012847dfe8b87054cbe2154b0488a9068": {
+"code_len": 6045,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x3b016025cd3d213c5779e10fe94a35ba440bd1c9"
+},
+"0x0c4e16899f2059f4e41ddb164317414a5c0d2988": {
+"code_len": 5662,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0528a32fda5bedf89ba9ad67296db83c9452f28c"
+},
+"0x0cef320d0c5793ade37964e2661a033771e53cd5": {
+"code_len": 21478,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0f4a1d7fdf4890be35e71f3e0bbc4a0ec377eca3": {
+"code_len": 14424,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbe2f0354d970265bfc36d383af77f72736b81b54"
+},
+"0x0fe906e030a44ef24ca8c7dc7b7c53a6c4f00ce9": {
+"code_len": 1137,
+"name": "Wrapped Aave Ethereum Lido WETH",
+"symbol": "waEthLidoWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": null
+},
+"0x1136b25047e142fa3018184793aec68fbb173ce4": {
+"code_len": 15323,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x11e048f19844b7baa6d9ea4a20ed4facf7b757b2": {
+"code_len": 3762,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x13d0503352f34b751cacfbe27e694b58561f2983": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1445f32d1a74872ba41f3d8cf4022e9996120b31": {
+"code_len": 22962,
+"name": null,
+"symbol": null,
+"token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x163f3103de041d25464e2c8a4f8f3187ec1856e0": {
+"code_len": 5942,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x177765d2220f7bfe630fa0d8286eb24b871b1799": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe9c245293dac615c11a5bf26fcec91c3617645e4"
+},
+"0x19647b0e6f6e3776378dac18047148d324472e02": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x19cea43713d4e6f082f5c4122cf81d74b8107fe4": {
+"code_len": 13381,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0x19e761d02e31707b4a9c042744d17815b1529f54": {
+"code_len": 45,
+"name": "DF wstETH leveraged looping",
+"symbol": "dfwstETHll",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"owner": null
+},
+"0x1b3264fab465d7eeec278a643e0ae7ed74f771a9": {
+"code_len": 16714,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb739bbf09cce3fcc95991282c4472bf93b713934"
+},
+"0x1c2f60e4f24f93c6153cfff1ff50d05902323d0b": {
+"code_len": 148,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2102a31cbd1250f6be28f35eae0d0ab1e7c5c023": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x22f9dcf4647084d6c31b2765f6910cd85c178c18": {
+"code_len": 3435,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xdef1c0ded9bec7f1a1670819833240f027b25eff"
+},
+"0x26c212f06675a0149909030d15dc46daee9a1f8a": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x277c6a642564a91ff78b008022d65683cee5ccc5": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x27ecba7da78d79c77449ecea18483b2c41d7b349": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2a166ae48f9f1fc27685582a61250011fd5363d8": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2a8b9ebc6b62e09f3b2b896bb004533bb4bfcb40": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe57d987a46d94974c8cc8e7647a55e88a38c4c38"
+},
+"0x2cbbe2487992d867588555d584cf98dd74b5df63": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2e91300051601f67b25983319e62933c38d3ac64": {
+"code_len": 23455,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2ebe19aa2e29c8acadb14be3e7de153b0141e2aa": {
+"code_len": 23202,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2f3f63c2fdec21155097bb61bf28aeab114f8803": {
+"code_len": 4105,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3035e72ed246f83890a05692cf25e3a02a75ff25": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xf8bc61cd7f41d63b9a800a41d8f3e080d89cfd63"
+},
+"0x310a2c115d3d45a89b59640fff859be0f54a08e2": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xfe55c0ec3642fc79d4eb2c591a0641f187fb0337"
+},
+"0x3208684f96458c540eb08f6f01b9e9afb2b7d4f0": {
+"code_len": 17993,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x33333aea097c193e66081e930c33020272b33333": {
+"code_len": 1901,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0b9915c13e8e184951df0d9c0b104f8f1277648b"
+},
+"0x3451b6b219478037a1ac572706627fc2bda1e812": {
+"code_len": 16600,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x352423e2fa5d5c99343d371c9e3bc56c87723cc7": {
+"code_len": 2093,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x365084b05fa7d5028346bd21d842ed0601bab5b8": {
+"code_len": 21498,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x36d8d9fc89eeb1abbfc6101cc23945e79416d9f3": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x394a93dcbdb927a8a0f6d1d8ea66f64e4d18be0c": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x24a6bb2261e5e818e59aa47b43acb68eae7f074f"
+},
+"0x3a1b97fc25fa45832f588ed3bfb2a0f74ddbd4f8": {
+"code_len": 22962,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3b290b58294f551c0928babfc943231c60c3aec1": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3f37c7d8e61c000085aac0515775b06a3412f36b": {
+"code_len": 123,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4028daac072e492d34a3afdbef0ba7e35d8b55c4": {
+"code_len": 11293,
+"name": "Uniswap V2",
+"symbol": "UNI-V2",
+"token0": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x429a56a319ef01ba4bfd97c45fb88312cab35962": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x42cd294ab9c4abc787109564e9cdb3ec73f5d342": {
+"code_len": 13307,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0x43c9361709be9ce6b1e33ac31426b08dbc09e58a": {
+"code_len": 3311,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x446187eceb4f6019994afbf7b4ccba75138e4340": {
+"code_len": 11044,
+"name": "TIE ETH leverage vault token(SPARK)",
+"symbol": "ETHLe-S",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0x44b0e03b702741eb9abeaef0432578f8046f6335": {
+"code_len": 4453,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xaeccdbedc3d3cb148ffc5bd8014b2a3a5ac36fab"
+},
+"0x4630f3aa064e9b560a38b4e977d9cd7ee8a3f037": {
+"code_len": 24404,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xde0aee03678b7b1b886c501a1b647c7caf0cd5e3"
+},
+"0x4998ff53c34e25495c21652be7ce63b0e40b0995": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x49d9409111a6363d82c4371ffa43faea660c917b": {
+"code_len": 7589,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x12a59eab07b1cdd176dad9e4cbbe7dd973c95d0e"
+},
+"0x4a9de7de834723723b041d230d9046e952f3ed35": {
+"code_len": 144,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4d5f47fa6a74757f35c14fd3a6ef8e3c9bc514e8": {
+"code_len": 2400,
+"name": "Aave Ethereum WETH",
+"symbol": "aEthWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4f64951a6583d56004ff6310834c70d182142a07": {
+"code_len": 22962,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4f962bb0ea0785c539f8ab52a17f1f873ddc355f": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x08d49c032f268d3ac4265d1909c28dfaab440040"
+},
+"0x50e88c954082c2fecae089e1885cabcf957a6bfa": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5141b82f5ffda4c6fe1e372978f1c5427640a190": {
+"code_len": 17346,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x53628befa12c80cfdc2c833e0bd13d1014e1985b": {
+"code_len": 13307,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0x53fea863844e05ba1e9559b2d3dc9eae74ffa77f": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8644daa288acb539a07d3dceb6d58f7a2af60c3d"
+},
+"0x540a83e36e5e6aa916a6c591934d800e17115048": {
+"code_len": 9379,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x55dcf9455eee8fd3f5eed17606291272cde428a8": {
+"code_len": 438,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x57228cc265548b57e9da2fdcfb8c4d3921aa9ebf": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x59cd1c87501baa753d0b5b5ab5d8416a45cd71db": {
+"code_len": 2400,
+"name": "Spark WETH",
+"symbol": "spWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x59f334e6fd56e2888b0d044a3c0fd72b861e409b": {
+"code_len": 18670,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5ae0e44de96885702bd99a6914751c952d284938": {
+"code_len": 1362,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5bf1030503107db67c3047a4f05439bcfbb40234": {
+"code_len": 5812,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0x5cede91b3c5783d093b2f6c29cb2571a11204b27": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5e3654082406519e35a5426bb54f29d2651bd1c4": {
+"code_len": 3340,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5f1dc84ba060ea3f7429c6a7bbedd9243cf1209b": {
+"code_len": 16980,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x60d2d94acb969ca54e781007ee89f04c1a2e5943": {
+"code_len": 1362,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x618c13371db671adbcba93e76f758e307e6a0871": {
+"code_len": 8347,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0000000000000000000000000000000000000000"
+},
+"0x618d22af373f3c78a7f212f5a00db9e01e916904": {
+"code_len": 2077,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x619ad2d02dbee6eba3cdbda3f98430410e892882": {
+"code_len": 2179,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x4f6f977acdd1177dcd81ab83074855ecb9c2d49e"
+},
+"0x63242a4ea82847b20e506b63b0e2e2eff0cc6cb0": {
+"code_len": 22786,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x697161a9ece8afd6ae30946d790077050f993cbc"
+},
+"0x63dcbd2045f0cc2b00769647e46e203f9b7a4769": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6452be03441d71813e28c2eb244c44eeb494d3f7": {
+"code_len": 2617,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6467e807db1e71b9ef04e0e3afb962e4b0900b2b": {
+"code_len": 2138,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6476ae89da5ed740b9ca4c462f34832afa3fe19c": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x443d1dd11d92b00f4e4489d036ec60443470ebe3"
+},
+"0x666fedd4cdd4e890a5ad20e7b60975409435a64a": {
+"code_len": 23154,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x67701c4f8ceafb5af4cf95cd9b91281a47aaeccf": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8a25d8c9fa8c7a726137f2d618d85cbc2c083f78"
+},
+"0x6a6ddd63d2a0eb9a7ec9730cc1f9784951b098fc": {
+"code_len": 16714,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb739bbf09cce3fcc95991282c4472bf93b713934"
+},
+"0x6be31243e0ffa8f42d1f64834eca2ab6dc8f7498": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x10649c79428d718621821cf6299e91920284743f"
+},
+"0x6c9c50c5ca694a9a519d178cc1f5332468e76e14": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb26e09e684c257fe03eb4d9e8cbae92bb81c90d7"
+},
+"0x6cae28b3d09d8f8fc74ccd496ac986fc84c0c24e": {
+"code_len": 123,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6e002b585a3e84ed48a5303bc56615b11f718f31": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc5903f10f9d831155ce5a2530d15e9c54e62c0a4"
+},
+"0x6e4141d33021b52c91c28608403db4a0ffb50ec6": {
+"code_len": 14248,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x1dcfc0de40453891c8574c8f6f7d51c67f069ad9"
+},
+"0x6ee6d00a21cfc60c48fab87214418f37d8dcddd5": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xeff5e888b6ab3be117d3ea69c6f730d5275335dd"
+},
+"0x700dabfbea08c7057e93f286e6ea089eaeb03cd9": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7122db0ebe4eb9b434a9f2ffe6760bc03bfbd0e0": {
+"code_len": 11175,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x75f21a97bd89a9a5683a9f46b5d5b4a080708dea": {
+"code_len": 1487,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x776019d001122c8f5db73e579ab33815dcb56b6f": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x777777c9898d384f785ee44acfe945efdff5f3e0": {
+"code_len": 2091,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0b9915c13e8e184951df0d9c0b104f8f1277648b"
+},
+"0x7a0f3963c666d4549e5909a7162b560abf9f006d": {
+"code_len": 19045,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7be84e74b34c5b8dfc4f1b5ceb0c1f36b270e77a": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7bf6349ae5d9de5b44416eb85baa41cc5ec3a666": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7ed9e2165e74b1cdf3a70aac8742d8e20c963e37": {
+"code_len": 5594,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0x7f137d1d8d20ba54004ba358e9c229da26fa3fa9": {
+"code_len": 24468,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7f54f05635d15cde17a49502fedb9d1803a3be8a": {
+"code_len": 23948,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x807cf9a772d5a3f9cefbc1192e939d62f0d9bd38": {
+"code_len": 2673,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbc33a1f908612640f2849b56b67a4de4d179c151"
+},
+"0x826e9f2e79ceea850df4d4757e0d12115a720d74": {
+"code_len": 7221,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8270400d528c34e1596ef367eedec99080a1b592": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x838c602ff675e78303b0542993af023ba69fd247": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x85b78aca6deae198fbf201c82daf6ca21942acc6": {
+"code_len": 1781,
+"name": "Lido ARM",
+"symbol": "ARM-WETH-stETH",
+"token0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"token1": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0x35918cde7233f2dd33fa41ae3cb6ae0e42e0e69f"
+},
+"0x863a7d330ad26a6d5aa4f7e8ed66c751c3f45780": {
+"code_len": 9474,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x88469316c5f828b4dfd11c4d8529cd9f96b2e006": {
+"code_len": 4561,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x888888888889758f76e7103c6cbf23abbf58f946": {
+"code_len": 287,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8119ec16f0573b7dac7c0cb94eb504fb32456ee1"
+},
+"0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x89c1528218f6eac5fda24a550de912b4d802c6d8": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x83664b8a83b9845ac7b177df86d0f5bf3b7739ad"
+},
+"0x89c30e3af15d210736b2918fbd655c9842fd74f7": {
+"code_len": 2191,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8d8b52e9354e2595425d00644178e2ba2257f42a": {
+"code_len": 3605,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x6967cef6ff12397c9c760e031b793153139f7a25"
+},
+"0x8ead05725ea0b02f2ea89f194af787f8224d132c": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xa427687f10cbccfa33967e23b344a6c1520514ef"
+},
+"0x8f10b468b06c6fd214b65f87778827f7d113f996": {
+"code_len": 13529,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x56792d335d510b313fa521747559821525a459be"
+},
+"0x8feab81d36e7576107d5de0758c1b839be31b4f6": {
+"code_len": 13322,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xace2b3e7c752d5debca72210141d464371b3b9b1"
+},
+"0x90551c1795392094fe6d29b758eccd233cfaa260": {
+"code_len": 21098,
+"name": "Fluid Wrapped Ether",
+"symbol": "fWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": null
+},
+"0x90896236b00a88959e427e5d47b73fd51bd82f1b": {
+"code_len": 2932,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x91551dc7928822a8bf30dd88d608fa7865011d8a": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc564ea711640e7cdb302257465a5265f9ae177b1"
+},
+"0x91eda28735ce089a8b5133476263c3fb8303c8ca": {
+"code_len": 1159,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xd6889f307be1b83bb355d5da7d4478fb0d2af547"
+},
+"0x92f3f71cef740ed5784874b8c70ff87ecdf33588": {
+"code_len": 16699,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x94269a09c5fcbd5e88f9df13741997bc11735a9c": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x951f36b2f8fd8b213ae999e53df1c77749a6cded": {
+"code_len": 7514,
+"name": "iPrvlAgent2WETH Vault",
+"symbol": "iPrvlAgent2WETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0000000000000000000000000000000000000000"
+},
+"0x954f286aec288af89601f53e5d8727540ba2f00f": {
+"code_len": 708,
+"name": "Definitive Shares Leveraged AaveV3 wstETH Staking",
+"symbol": "DEF_",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0x3b016025cd3d213c5779e10fe94a35ba440bd1c9"
+},
+"0x95db48cbfe79af3ea982eca5b9d78bc783fc06cc": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9600a48ed0f931d0c422d574e3275a90d8b22745": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9768f31bd299fa1ca98edd7aa15fc84d94c33f7c": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x999eb1bbfabbf5a6b3cf4ea6369b3abbd51d8fcd": {
+"code_len": 3014,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9b6f014ba4df10871302cb1a781ab1c423bca9ed": {
+"code_len": 2258,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9bbd78bf99ff21d75a0d1d94582cb7dd70f07339": {
+"code_len": 2927,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9ccf93089cb14f94baeb8822f8ceffd91bd71649": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xa9bb3c0637a9bc10a43b6d9565a8e1c287b3d2de"
+},
+"0x9e092cb431e5f1aa70e47e052773711d2ba4917e": {
+"code_len": 6162,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9ec9e483edb2daca782222ff32b261ad56e43879": {
+"code_len": 15302,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9f2225f17f1efd42b386c244586c709da1c35c47": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xff1b76e2a126f2edf4c942d1a9ea44c749f97690"
+},
+"0x9f79cd3b65a60e99ea169671b4c93ab26bb629ee": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa0d3707c569ff8c87fa923d3823ec5d81c98be78": {
+"code_len": 3534,
+"name": "Instadapp ETH v2",
+"symbol": "iETHv2",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+"owner": null
+},
+"0xa153c20d163aa7552ae1beb6e5f67ff7c81f3aca": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa4fbf48d6d9e91249f5fa64c05a5a3b7e5c654a7": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa6381631e0634e97e23a80a3c57f9582aa959e16": {
+"code_len": 23337,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa7927a3973a24278c59b13d92a06449a68d5e46b": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xd49b131cbc9d58f01f017cdcf6214f76f58322f2"
+},
+"0xa9a3b9b7df809eaeb25a8586752c5a32d3ac52cd": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa9c39d49be0511fb4698f1452e267dbdda2f5b1e": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8369e7900ff2359bb36ef1c40a60e5f76373a6ed"
+},
+"0xaa4b31c0019f5b710d0a7f3971f87ef9c7173826": {
+"code_len": 24466,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xacaa661117bfe4f08e0a6c1581dcaf47b021291a": {
+"code_len": 438,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xacce78983965c7694f68c8dfec8d4dd600bf6411": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xade1e3b40b58e51df923cfbffcfb3502a5b07d1a": {
+"code_len": 2244,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xadfb94ae6e9f75c26eaa1cac572e092f6450f64e": {
+"code_len": 4467,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xaedddb1e7be3b22f328456479eb8321e3eff212e": {
+"code_len": 11583,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0xaf05213903710ef90fea2c24aff9643b3bc66b3c": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xaf5acfd3d61f82914be53e236003b5b09895f18a": {
+"code_len": 11405,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xafbf278e06d2269aba2a4898afbab2ecb2584924": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb03feb49877a85925f15b42388f22512976ed54d": {
+"code_len": 15332,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb057603745931de2e0849efc0caa9358a0003860": {
+"code_len": 148,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb28ca7e465c452ce4252598e0bc96aeba553cf82": {
+"code_len": 23868,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb2ba39b3a9c332c59af6586e601810cfcfdd5392": {
+"code_len": 8892,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb3c4f7d668164e3bf28f6ac377005caeb6012e1f": {
+"code_len": 123,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb4790b9567af88fab6398f8cd21f4460e076c408": {
+"code_len": 4299,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb5b29320d2dde5ba5bafa1ebcd270052070483ec": {
+"code_len": 45,
+"name": "Real Yield ETH",
+"symbol": "YieldETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0x69592e6f9d21989a043646fe8225da2600e5a0f7"
+},
+"0xb70c29239620ec652870b788c831dbb6c084c5ec": {
+"code_len": 61,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb745b681db7b2d254e8c98624bef13681305cad9": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb748952c7bc638f31775245964707bcc5ddfabfc": {
+"code_len": 10038,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x246e20bf778b3e16cb71eca535f40f8c4e6c4185"
+},
+"0xb7d7bf8f2e0375eb04fec01b1c9f8e62e0b64a5b": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xfb3ce81f610bfc633db2bdb54d2bfdc0b5047dce"
+},
+"0xb8a451107a9f87fde481d4d686247d6e43ed715e": {
+"code_len": 22332,
+"name": "Fusion stETH looping Ethereum",
+"symbol": "fusnstETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+"owner": null
+},
+"0xb8e71d4ac0916a587a21e8bd85e4a4c30ba55ed3": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb99f05b0fb4bddaac13e6a384178fde65d6b9b58": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xba1333333333a1ba1108e8412f11850a5c319ba9": {
+"code_len": 24538,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbab7811cd82598124e21632cc561b4826173e6f2": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbee3211ab312a8d065c4fef0247448e17a8da000": {
+"code_len": 1855,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x97f7d4093e5bdd0776e2ca90c90124c5e16ca569"
+},
+"0xc1a2499ffb03ae462242890cb852cc80cb0203cd": {
+"code_len": 24334,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0xc2b92b6c69e5c3b6b29385c1a17fee906e0ca910": {
+"code_len": 16937,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc38d57e5e4e74ea1cb8b6cd93791ddd5493affe5": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x44f282832496bf95192ae687e461a9607b7bd326"
+},
+"0xc8ee801b35a82743ba7f314623962a2bbfdbc90a": {
+"code_len": 3414,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc9632e9cbdee643bc490572dd0750ea394e8e3a9": {
+"code_len": 24110,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0xc9b0dce849e2d23cb1c33167e474d5f45926f024": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xca71c36d26f515ad0cce1d806b231cbc1185cdfc": {
+"code_len": 9327,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcaf0beadeaefc66fef60ac6526ab566d58c8647a": {
+"code_len": 6931,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcbd78f8fb96bae40826a601f8b9ba17782d62527": {
+"code_len": 2853,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcc45b79ff55cb8ca3048eac088f1e9f2ea9bec36": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x242ac0438f4686012f86196bec77d87157cf39e1"
+},
+"0xcdfa7efe670869c6b6be4375654e0b206ef49c89": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcfd23170c2a4fdff9b03493056d71aa275468fe8": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd1781818f7f30b68155fec7d31f812abe7b00be9": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x2e0929bd71c21cfc66dce799b132f979ff8db7a0"
+},
+"0xd1c117319b3595fbc39b471ab1fd485629eb05f2": {
+"code_len": 2004,
+"name": "vaETH Pool",
+"symbol": "vaETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd340b57aacdd10f96fc1cf10e15921936f41e29c": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd3674dc273236213379207ca3ac6b0f292c47dd5": {
+"code_len": 6606,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x781b4c57100738095222bd92d37b07ed034ab696"
+},
+"0xd3cb0dc5ea9481b9e6361e975ac13a73c3183cf0": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd4f480965d2347d421f1bec7f545682e5ec2151d": {
+"code_len": 225,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8119ec16f0573b7dac7c0cb94eb504fb32456ee1"
+},
+"0xd5499a1d5c78413d4f7964549f96836cfd3de82b": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd72163a5587d5554f7cb2fd54ad00045a0a739ba": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd73244e51c01b730644b540fd5f099dc932321a8": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd8b27cf359b7d15710a5be299af6e7bf904984c2": {
+"code_len": 366,
+"name": "EVK Vault eWETH-2",
+"symbol": "eWETH-2",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": null
+},
+"0xdef171fe48cf0115b1d80b88dc8eab59176fee57": {
+"code_len": 9978,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdff877a3365f4a91a50fd8d8c95643be4e2e2ec2": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe0554a476a092703abdb3ef35c80e0d76d32939f": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe0ca26e5a6b0f2776ed14db18d4f238c1c7da03e": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe2d6a2a16ff6d3bbc4c90736a7e6f7cc3c9b8fa9": {
+"code_len": 366,
+"name": "EVK Vault eWETH-13",
+"symbol": "eWETH-13",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": null
+},
+"0xe37e799d5077682fa0a244d46e5649f71457bd09": {
+"code_len": 19638,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe78c05c508405207ecc256781b9415e6de1c8336": {
+"code_len": 19372,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe8c060f8052e07423f71d445277c61ac5138a2e5": {
+"code_len": 10625,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe9fe5a0f5e4b370ae60d837da58744666d5c06f7": {
+"code_len": 10066,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xebe0e9e862c45768137372f4181c7dec212629a4": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x19f0b4a541ef598059c0f3174400486e120a84d0"
+},
+"0xebfe63ba0264ad639b3c41d2bfe1ad708f683bc8": {
+"code_len": 23295,
+"name": "KyberSwap v2 Reinvestment Token",
+"symbol": "KS2-RT",
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xec04880883cc6ce406b125975604a36ccd83379d": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0e2852b070fbf866acecb93dec04b91f02804cfe"
+},
+"0xeeba71a6ea5b13d27555fb11914f1252463f6969": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xeec0048ef14b44b1dbec1cf0f7c9c9e31f3d42ca": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf081470f5c6fbccf48cc4e5b82dd926409dcdd67": {
+"code_len": 12810,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbe2f0354d970265bfc36d383af77f72736b81b54"
+},
+"0xf0bb20865277abd641a307ece5ee04e79073416c": {
+"code_len": 7514,
+"name": "Ether.Fi Liquid ETH",
+"symbol": "liquidETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x0000000000000000000000000000000000000000"
+},
+"0xf3ef2019e1da1dd693a00621adf0fb033d62079c": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xcfe5532538c3455d633fd7cffe89ccb4b0a34b88"
+},
+"0xf4279e93a06f9d4b5d0625b1f471aa99ef9b686b": {
+"code_len": 11572,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x7340d1fecd4b64a4ac34f826b21c945d44d7407f"
+},
+"0xf8f59620f260583e833d43a1940e6d210d0ce912": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfa1fdbbd71b0aa16162d76914d69cd8cb3ef92da": {
+"code_len": 1909,
+"name": "Aave Ethereum Lido WETH",
+"symbol": "aEthLidoWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfb1948aa0337afc9da4644971723c1f3a63d98ef": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x2158e7614eae8434eb5cfdc921561dac779a0ec6"
+},
+"0xfd6db5011b171b05e1ea3b92f9eacaeeb055e971": {
+"code_len": 24506,
+"name": "Turbo STETH",
+"symbol": "TurboSTETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0x69592e6f9d21989a043646fe8225da2600e5a0f7"
+},
+"0xfe36054a6b73de8cb0d7ac5f68efd508ea6e76cc": {
+"code_len": 3642,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfee97c6f9bce786a08b1252eac9223057508c760": {
+"code_len": 3538,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xff34a6fe7481d2eb5d07c89032a6875baa072952": {
+"code_len": 22721,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc5d49b440aa8c92e6d3d25c259508b96885a59ad"
+},
+"0x00b479df4b6faf2490138bbb5846e27975878087": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x02edd21f1db8eb146be60998e9801691e725f119": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0x04c154b66cb340f3ae24111cc767e0184ed00cc6",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x02f592ac11cd1217d0a92e678e61ab3e1f141bae": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x06cd8c7a8b6c15d6bad92f857d6f3e9b60c66db2": {
+"code_len": 23400,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x08578c405b29df24c64953a6454bf9ebc8c38d0f": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x4dafa8df50a3e09da5de9ed4761e9da2815ce945"
+},
+"0x08e7d7c6ee9ffbdbcbc211284518b592e9d57f29": {
+"code_len": 24404,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x830e61cf1b9e8f73957781d75f01ee619e77bb64"
+},
+"0x08fc17a6a79c74cc6b59868fc503f4f228454e8f": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0b8c700917a6991fea7198ddfc80bc8962b5055d": {
+"code_len": 5763,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0x0cbc13b84286007ec4f17cd0f9dc7d7ca6ee4fff": {
+"code_len": 4085,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x10a1fcbf71af928b7a214fe79d0592a6ce4902ec": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1231deb6f5749ef6ce6943a275a1d3e7486f4eae": {
+"code_len": 5176,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x55117eccc867db72aeb25f728ccf57c3c3b4faee"
+},
+"0x16c6521dff6bab339122a0fe25a9116693265353": {
+"code_len": 15552,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1858b76756d19f8cb7c7756a0f96e0d7673285ed": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x4f8df2571109d92ecea3111658da35a419abe48a"
+},
+"0x1c1f0efc37f83e8014d2b28b48f49214f21d9935": {
+"code_len": 21007,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x237a398ce090e8f64df9351821f7a1b24cb734b2"
+},
+"0x1c24a4b9bdb04994d18d9e8bdd46038c8002c22b": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1fa02e36cb086f2a89adba718c65db7085d16756": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1fda9690926f064981306af601631420dd76c8c1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2303617400685c71c2d3711a7de70145e31842a2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x245e1ddc0669acd0997114dbf5822418ba62d020": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2559ea5178c23a10b20caaf8c364c036e86f07f9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x25d84ad48ec789cf91b2d0b288cdbbd1a9819191": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x28104d4f703ee5b5011cefe106f54efd56f33f95": {
+"code_len": 24380,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x297fc7998b281f8f4eaa168cfd2d44dba37247c6": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8f840ec42c822b3ad1af30bdbf569bfc1804e29a"
+},
+"0x2b60fe81fff124709c9c7456ff871ce945a621cf": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2be26646814d01cf5020aab653fb8f5875a5c1a4": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xdcf972e3851620d1ba5201b923391b9f6a3ba528"
+},
+"0x2f881f41af772808b848c382370710dca0415bf9": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc656e6c85482e43226366097fadb5140828f459e"
+},
+"0x307b52c49704b4bd9de5c07f2043c8c3a3b7c765": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x309a205b1093e8a150f9304c43455f8042db11bc": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x58a57bae4720d2d2d6e2c1a4423a3b090cb0a1e5"
+},
+"0x3167c452fa3fa1e5c16bb83bc0fde4519c464299": {
+"code_len": 5428,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0x3171a52ae756f029105471d29907b3fd8ecc5893": {
+"code_len": 10605,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb31c1c5ba2d96e601f165ec2947601a4f5e2321b"
+},
+"0x3321496ae7ce0f8dc8e33805166eb79daac10623": {
+"code_len": 8201,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0x342686053986b43cf852b94ca5afc46151296685": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x36b26bd7af5f989dfe0ee1a8a9d9dd198d389ca2": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc5e461682bc0a2b273ef5b9e659f123e90120a57"
+},
+"0x3733493ec5d2c181dcd7c54ed100641c0f07bb0e": {
+"code_len": 22962,
+"name": null,
+"symbol": null,
+"token0": "0x04c154b66cb340f3ae24111cc767e0184ed00cc6",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x395db423a422ccaffb43034f7fa05b6dd63c05a8": {
+"code_len": 11141,
+"name": "TIE ETH leverage vault token(SPARKV2)",
+"symbol": "ETHLe-SV2",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0x39eee2a24fc3ed0fcb8dba18af3964c2446405e8": {
+"code_len": 3642,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3b025fd697fca5dae18c8e1037d994517398cdba": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3cbd29f752945313199585172778c85437c15732": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x408ea1bc71ec2562abcb27520cf7077718403496": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x43c014e1e6afeb8a76fde2420a0b65e1ca06c9bf": {
+"code_len": 23035,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4585fe77225b41b697c938b018e2ac67ac5a20c0": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0x2260fac5e5542a773aa44fbcfedf7c193bc2c599",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4bacce55f0991cfc4d919f7f50edb8be028e37df": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4d455c3554ff1d699efd7b1a9c587b05cf1b0908": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5688521cc0383c195bfd210c717efed2cbf6d1ab"
+},
+"0x4fe93ebc4ce6ae4f81601cc7ce7139023919e003": {
+"code_len": 5314,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x51c72848c68a965f66fa7a88855f9f7784502a7f": {
+"code_len": 20805,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x53f7b86f283395f3193417c040fa9cf1462905e8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x58a57bae4720d2d2d6e2c1a4423a3b090cb0a1e5": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5e9c1df66b6a1a5d2d7afd277a33d902c80f6f27": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5f07d634561898d4b56e74b6634bb3c0066bcf5e": {
+"code_len": 21467,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb31c1c5ba2d96e601f165ec2947601a4f5e2321b"
+},
+"0x6047b384d58dc7f8f6fef85d75754e6928f06484": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x630fd551ec58a6ea3b65714df737d294a1936ca1": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbba4c8eb57df16c4cfabe4e9a3ab697a3e0c65d8"
+},
+"0x669173f1505025bc31fc7245fe4565659ca0e6e0": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x66a9893cc07d91d95644aedd05d03f95e1dba8af": {
+"code_len": 19499,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6762276585c193c840c20c492a7b63df8b28b0ae": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x167ec339e5539100bc453ac349f012e194bf85a3"
+},
+"0x67cfca511f945e436063aba8f5e64fb8e06af9d6": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x58a57bae4720d2d2d6e2c1a4423a3b090cb0a1e5"
+},
+"0x68a14629cb07c74259f481382fe8b6cfd8970121": {
+"code_len": 24576,
+"name": "wstETH/WETH Spark Looper",
+"symbol": "ysWETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": null
+},
+"0x6bcf0f976f3e82e844e59d47e7e4745d00fe93b1": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x28cd8363cbeae51faf8ae752aee7c37bc2a85120"
+},
+"0x702b6770a81f75964ca5d479f369efb31dfa7c32": {
+"code_len": 6166,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0x706aa50385c51596b6d9cbcf97645c6a98940c03": {
+"code_len": 4570,
+"name": "WETHWstETHExchange",
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x72e1786854cd8263dcfff70cb157f9b6e36f6414": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x92883be226773b7e8ad50998330ba3317ad5f7c2"
+},
+"0x749f88fe6b09cc8852ec943a5e507bb5d1bbffd5": {
+"code_len": 2077,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x79c0230b1772ac789cb443e1a23cd725b31bad42": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x79f291f37ba45eba6eada1b20378982dd472893d": {
+"code_len": 4680,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7bfa3489f785d2381d421ea7101e91caaea3bbc4": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbc3f8b685b0622c46292f8a876d3a66b365b2582"
+},
+"0x7d57177224ec5c13d601ec049369988b6f236887": {
+"code_len": 3642,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7f7f0e44a00a5d7c052ce925b557f07b2f24ee4b": {
+"code_len": 2172,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x72181c2739928976e82d1cc1786b09f9a59b52de"
+},
+"0x80927ad841a9b64a0957a23d7b55ecec1e5ee20d": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x191ca211ec83afa329d31aa4d115310cbf03dfba"
+},
+"0x840cffa2a3a6f56eb2f205a06748a8284b683355": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x87885aaeeded51c7e3858a782644f5d89759f245"
+},
+"0x840deeef2f115cf50da625f7368c24af6fe74410": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0xbe9895146f7af43049ca1c1ae358b0541ea49704",
+"token1": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x847bb50bf71faf0d33097b50283a9a6bdf2a7b11": {
+"code_len": 321,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xfaba8f777996c0c28fe9e6554d84cb30ca3e1881",
+"owner": null
+},
+"0x8494d3428290b903eb89bdf703fbd04551bd4412": {
+"code_len": 24280,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x830e61cf1b9e8f73957781d75f01ee619e77bb64"
+},
+"0x84d113c540fe1109af6d629cd24ff143d743a279": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbf176b8bc95a2b944ee97a85a97eea912a4a9da7"
+},
+"0x852f79dad4e6c44a89be189dc3ecf51b3c5273c8": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x854f4bdb83ef05d9f7a4d285ce68209603bda706": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x8f840ec42c822b3ad1af30bdbf569bfc1804e29a"
+},
+"0x877112076b29f089536496a79a441ccad477d2f2": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x87e4e27ec87dc211d592042bd4c6f464deb16f26": {
+"code_len": 8139,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x893411580e590d62ddbca8a703d61cc4a8c7b2b9": {
+"code_len": 6368,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0x8980170bacd458d29bb1d9e88398e9932dc4f6f5": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8f840ec42c822b3ad1af30bdbf569bfc1804e29a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8faa0000c10015610005ca010ee000d006e0e820": {
+"code_len": 4530,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9008d19f58aabd9ed0d60971565aa8510560ab41": {
+"code_len": 16165,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x96c0bc459996c0df96ffb5213f932b9d2f39744f": {
+"code_len": 21122,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0x975361c210b243071ec2b6c3d76f740c7a8db0f2": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x986d9c8f3868b15b4447bc4e2e6628447d9de0b5": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9ba0cf1588e1dfa905ec948f7fe5104dd40eda31": {
+"code_len": 10261,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xc493f943a1fd910d01dcabea86e61415ce43e787"
+},
+"0x9c3b46c0ceb5b9e304fcd6d88fc50f7dd24b31bc": {
+"code_len": 45,
+"name": "Curve.fi Factory Plain Pool: frxETH/WETH",
+"symbol": "frxeth-ng-f",
+"token0": null,
+"token1": null,
+"coin0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"asset": null,
+"owner": null
+},
+"0x9ca3983b3bd35609b78686bede00f70058f3af0b": {
+"code_len": 18703,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9d8d615033ea538bb973ee078639392b3d3f9d73": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9f292238eab7809dfc41066c0efeee230b425b88": {
+"code_len": 22395,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0xa434d495249abe33e031fe71a969b81f3c07950d": {
+"code_len": 5763,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0xa85cd6fe2f9e3ddc3f635f66a2773f71cfafac4d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xab515542d621574f9b5212d50593cd0c07e641bd": {
+"code_len": 8429,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xabc42ced58e01141ad7e845cbaa9578a5d27fac2": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb1256590381706f7d5762883226cdb01cd521d4b": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb36599414542f6630d411485d968f25592ca9091": {
+"code_len": 24383,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xed1bc3acb986a57a4abcaf13d9c3174fbf5e941b"
+},
+"0xb5df75f0bd1148a792006dec84f038e4552adc86": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xfcbb029da4eae076d377487c9d1e91860767e970"
+},
+"0xbc3f8b685b0622c46292f8a876d3a66b365b2582": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbd7d6a9ad7865463de44b05f04559f65e3b11704": {
+"code_len": 7907,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x3300f198988e4c9c63f75df86de36421f06af8c4"
+},
+"0xbedfac7488dccaafdd66d1d7d56349780fe0477e": {
+"code_len": 2416,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc5e461682bc0a2b273ef5b9e659f123e90120a57": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc63a4f1072374ab8b2abc81bb1f3bf009fd49565": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc7968940cf39cac2ee903df6f32c1f33d9a7687a": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xee2826453a4fd5afeb7ceffeef3ffa2320081268"
+},
+"0xc7bbec68d12a0d1830360f8ec58fa599ba1b0e9b": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"token1": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc8eb2cf2f792f77af0cd9e203305a585e588179d": {
+"code_len": 23635,
+"name": "pxETH/wETH",
+"symbol": "pxethweth",
+"token0": null,
+"token1": null,
+"coin0": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"asset": null,
+"owner": null
+},
+"0xc92478912779758b8f757230ec816d3a47c52fe2": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xbba4c8eb57df16c4cfabe4e9a3ab697a3e0c65d8"
+},
+"0xcf85f5296291e6062a3d6fe9f0e2ade2bbf3d7fe": {
+"code_len": 20263,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb31c1c5ba2d96e601f165ec2947601a4f5e2321b"
+},
+"0xd01607c3c5ecaba394d8be377a08590149325722": {
+"code_len": 5428,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0xd05bc6f6dae2d04f8c0976e3e8061f92052b628d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd078805521208194be5d1d649a7a6cc989ef8ab2": {
+"code_len": 3961,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd11d1565f6180b1715008b4b7910e77d2ee59627": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd322a49006fc828f9b5b37ab215f99b4e5cab19c": {
+"code_len": 7907,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0xd5002392a4a84ed615d06fe9af698b9b1584b604": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd5b32c3e9021c8b6c73f6b86e5652693d4be4ab5": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd7852e139a7097e119623de0751ae53a61efb442": {
+"code_len": 12281,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5300a1a15135ea4dc7ad5a167152c01efc9b192a"
+},
+"0xda961c843d6671980790b4d2105af139bf73ee79": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x1fa02e36cb086f2a89adba718c65db7085d16756"
+},
+"0xdecc46a4b09162f5369c5c80383aaa9159bcf192": {
+"code_len": 10911,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x187aae17d4931310b3fc75743e7f16bdc9ed77e9"
+},
+"0xe00fc2b697ca2494746275889f1d13ce8a57b547": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe0758ab0cbd573a4f879fc08a2a9da80a662ccb4": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe170ed9d77792397271d564c7161351d69fe9300": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe6b3612552232d21e7f0963fa3914a77d049a46e": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe83f596297dc4ebbd97e7e17843716103cddbdf6": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xebc9d42eb4402f8589aa7a19fed174959af8ba6e": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf12b8c165eff8ea6fa961241e6b064a118777709": {
+"code_len": 11044,
+"name": "TIE ETH leverage vault token(SPARK1)",
+"symbol": "ETHLe-S1",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+"owner": "0xb31c1c5ba2d96e601f165ec2947601a4f5e2321b"
+},
+"0xf27260cf22538acb327fa00455d92ef7e4ec2bb2": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf29b08ab41beb3024fddbedc411675f848915f09": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xa967ba66fb284ec18bbe59f65bcf42dd11ba8128"
+},
+"0xfae34c9230c7fa3a596966a1126e63d873af9b92": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xfcbb029da4eae076d377487c9d1e91860767e970"
+},
+"0xfc5b0c0458d0684dc813a8186523415e750a0cb0": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfcbb029da4eae076d377487c9d1e91860767e970": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfd8338b17d628af141d0e6e7664c3fd90e08385e": {
+"code_len": 23400,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfec914eb848facdf0a7fd58c94c34f5849787c98": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x4e4f303181150fa69d8ca2277cb4aeb79672025c"
+},
+"0x415f04fb06abd3ec6ed32452f8318504ecdc322b": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9197288ab5d94ba64225c7e115808ef0be7ca865": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x237a398ce090e8f64df9351821f7a1b24cb734b2": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7cdc5026eb954e2d6bfe579076d4da512c8345bf": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1f19d341f2bf1da0911c24d883a9b705c0512fe1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd3a3878709affd3131b1bbe180d87b3e8037c0b0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xab0ad42b3dbdf1fde252fd7730993108cf76baba": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5186b7e2f8bbc536f0606ef27150022b84815c9f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd720f40d0856892c66177d81c9d46d4ad8eb0006": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7dfecffe8dd494816d6b8aeb4f38026f2282dc91": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa4c91401b0e22bcf8e9ba39ea82e39ed6ba4bf77": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf1e6a7d2c87beda47a8d5d218f51da12ce44d1f7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5ac744db5138d3509f8a44a11118c7280027e7f0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8b81420441ac3933c58d1190c8499c2f89eb1263": {
+"code_len": 23,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc3ba3ed0519efb403fc76a9c23a0c9399b5affbe": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6fb44d57afe38d2a49c424cffbeaf340ceb82557": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3dfdede9e18424814ef1ccdb3d0c9dd3b1947830": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcb954495438b23e792de53f1352cafe20e14521a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6d9d8a2af5d14cec0aa593e047573e85c6e3a458": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x46c3f732fe0a7db1a7273515bc36c907feb2cf52": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb3ca090080db699aaf8f1b9a9a50de5d9e6c4cc1": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xd1628e0f21272049e7004b90bd25cc849a5b36e4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2aba8118fbefc1830a81ae493cae23e516eaf89a": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa937f63ba1d69fd7e022fd50628b6d8fcfbde52d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xde51ec5d10484a21ec0b9d7c60d76a95977da29f": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x3c66133a7fd29ab1e551db9e8832dca0cead7a16": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1e2799e0071e535468097e04ad23b9fe3ae5a6a5": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdb6ded7034dc4224eb552349f696a9360377610f": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf79a7de72994c64fe6f29085ce58a54aee190615": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa6d568fe16689d534f6686a9ec0ce4c196282e86": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa02f498e5102552ee27a2f10caa5104adbab03f9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x86da1280642d2ef80a2d113172bf58bf657ec6d4": {
+"code_len": 23,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x08d1675613e77968115bb4a199170ee33ad3e014": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x59c5e18a736ac6424a4253174cfd9625f5d5fef0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1db27aba531a03499dbb24ec71a443c84b73d022": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf65e824dfeeeec2cde9d9f0d611cf26ec4bd2209": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x83ddf9b39da1607db2c52fba53d1852e38d18157": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x04b2c9be5dcb2bb9e107fac702433ab87dcc86d9": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8b840a61169c8f3235e82e74a5c2563fef6b24cf": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfaeb76990ae84faeb6f64fd5797ccf38f829f999": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xb7230f79a3544d0e7d8117495b7c2422401f1e77": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x81397dbe05e0df839f16d9c52869f70a69f00bdf": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfc7fafdb8e39ec7eb891fa079340e1efa9617c39": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x00000000000014aa86c5d3c41765bb24e11bd701": {
+"code_len": 18797,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0b925ed163218f6662a35e0f0371ac234f9e9371": {
+"code_len": 2400,
+"name": "Aave Ethereum wstETH",
+"symbol": "aEthwstETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x0e94c69d5607929befe875ffb84882a44f716a61": {
+"code_len": 1660,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x10649c79428d718621821cf6299e91920284743f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x111111125421ca6dc452d289314280a0f8842a65": {
+"code_len": 24294,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x9f8102b1bb05785bad2874f2c7b1aaea4c6d976a"
+},
+"0x1111111254eeb25477b68fb85ed929f73a960582": {
+"code_len": 22484,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5e89f8d81c74e311458277ea1be3d3247c7cd7d1"
+},
+"0x1111111254fb6c44bac0bed2854e76f90643097d": {
+"code_len": 21203,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x5e89f8d81c74e311458277ea1be3d3247c7cd7d1"
+},
+"0x12b54025c112aa61face2cdb7118740875a566e9": {
+"code_len": 2400,
+"name": "Spark wstETH",
+"symbol": "spwstETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1982b2f5814301d4e9a8b0201555376e62f82428": {
+"code_len": 1779,
+"name": "Aave interest bearing STETH",
+"symbol": "aSTETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x19f0b4a541ef598059c0f3174400486e120a84d0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x20811867707eb9f2c8a1b2bb8bae6ce3f9befbdd": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x21dc459fba0b1ea037cd221d35b928be1c26141a": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x21e27a5e5513d6e65c4f830167390997aa84843a": {
+"code_len": 45,
+"name": "Curve.fi Factory Pool: stETH-ng",
+"symbol": "stETH-ng-f",
+"token0": null,
+"token1": null,
+"coin0": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+"asset": null,
+"owner": null
+},
+"0x24a6bb2261e5e818e59aa47b43acb68eae7f074f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x2e0929bd71c21cfc66dce799b132f979ff8db7a0": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x443d1dd11d92b00f4e4489d036ec60443470ebe3": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4abef426c92c57cb0c8028f6343e18fdd69aa967": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4dbe3f01abe271d3e65432c74851625a8c30aa7b": {
+"code_len": 2739,
+"name": "vaSTETH Pool",
+"symbol": "vaSTETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x51febf77dcf636c710ec42c4735bdd420dcd9eda": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6b6976aa97cd2473b388fa9b9eeb8cca4f5a77a4": {
+"code_len": 366,
+"name": "EVK Vault ewstETH-11",
+"symbol": "ewstETH-11",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"owner": null
+},
+"0x73b7cdacced7f6372ff32278eff099eca1b814be": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7575e4f77ff4f650dda9c89f5573bcc9c145d13f": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0": {
+"code_len": 6492,
+"name": "Wrapped liquid staked Ether 2.0",
+"symbol": "wstETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8644daa288acb539a07d3dceb6d58f7a2af60c3d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x8a25d8c9fa8c7a726137f2d618d85cbc2c083f78": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x9aaddbb077a873ad0551441fc175b34e2ac76005": {
+"code_len": 171,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xa427687f10cbccfa33967e23b344a6c1520514ef": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xaeccdbedc3d3cb148ffc5bd8014b2a3a5ac36fab": {
+"code_len": 14024,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb897a812c212dd8361c55cbedf01f000a0effac6"
+},
+"0xb40a6d4c73766f769cb3393b62488fd57db04aa4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xbc4b4ac47582c3e38ce5940b80da65401f4628f1": {
+"code_len": 366,
+"name": "EVK Vault ewstETH-2",
+"symbol": "ewstETH-2",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"owner": null
+},
+"0xc035a7cf15375ce2706766804551791ad035e0c2": {
+"code_len": 1909,
+"name": "Aave Ethereum Lido wstETH",
+"symbol": "aEthLidowstETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc383a3833a87009fd9597f8184979af5edfad019": {
+"code_len": 2151,
+"name": "Instadapp ETH",
+"symbol": "iETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc5903f10f9d831155ce5a2530d15e9c54e62c0a4": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcca852bc40e560adc3b1cc58ca5b55638ce826c9": {
+"code_len": 1419,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcf5540fffcdc3d510b18bfca6d2b9987b0772559": {
+"code_len": 14721,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x498020622ca0d5de103b7e78e3efe5819d0d28ab"
+},
+"0xd211a02a0adde56bb7f9700f49d4ba832adc7ddf": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdc24316b9ae028f1497c275eb9192a3ea0f67022": {
+"code_len": 15735,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": "0xeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+"asset": null,
+"owner": "0xecb456ea5365865ebab8a2661b0c503410e9b347"
+},
+"0xdc66f6313973ab834b3b79923fb6bb843cff18c9": {
+"code_len": 5115,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe0e0e08a6a4b9dc7bd67bcb7aade5cf48157d444": {
+"code_len": 23750,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x1e0ef4162e42c9bf820c307218c4e41ccca6e9cc"
+},
+"0xea57dc30959eb17c506e4da095fa9181f3e0ac6d": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xf8bc61cd7f41d63b9a800a41d8f3e080d89cfd63": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfb3ce81f610bfc633db2bdb54d2bfdc0b5047dce": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfe55c0ec3642fc79d4eb2c591a0641f187fb0337": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfeb3731a0595fcca35641c84aa36125f0f73824b": {
+"code_len": 6588,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xe40961f9bb26abc7f3f82f6086f43e46c189bde2"
+},
+"0xff8432ea93ce82ef9a8a7fbd2ed160ad9eda732e": {
+"code_len": 14024,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x2f675e4ad89e4abf87c5ad25271a70867bb72b57"
+},
+"0x000000000004444c5dc75cb358380d2e3de08a90": {
+"code_len": 24009,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x1a9c8182c09f50c8318d769245bea52c32be35bc"
+},
+"0x0be5149120375a4b5ba59352d55173c9b0283c3d": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x167ec339e5539100bc453ac349f012e194bf85a3": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x1b7a4c3797236a1c37f8741c0be35c2c72736fff": {
+"code_len": 190,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x28cd8363cbeae51faf8ae752aee7c37bc2a85120": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x31a54947b7692314fca08f256494b4272beb2fc0": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4d5401b9e9dcd7c9097e1df036c3afafc35d604f": {
+"code_len": 45,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x4d9f9d15101eec665f77210cb999639f760f831e": {
+"code_len": 45,
+"name": "Curve.fi Factory Plain Pool: stETH/frxETH",
+"symbol": "st-frxETH-f",
+"token0": null,
+"token1": null,
+"coin0": "0xae7ab96520de3a18e5e111b5eaab095312d7fe84",
+"asset": null,
+"owner": null
+},
+"0x4f82e73edb06d29ff62c91ec8f5ff06571bdeb29": {
+"code_len": 23,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x5688521cc0383c195bfd210c717efed2cbf6d1ab": {
+"code_len": 23,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x56cf0ff00fd6cfb23ce964c6338b228b0fa76640": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x6951bdc4734b9f7f3e1b74afebc670c736a0edb6": {
+"code_len": 23635,
+"name": "pxETH/stETH",
+"symbol": "pxsteth",
+"token0": null,
+"token1": null,
+"coin0": "0x04c154b66cb340f3ae24111cc767e0184ed00cc6",
+"asset": null,
+"owner": null
+},
+"0x6a000f20005980200259b80c5102003040001068": {
+"code_len": 24562,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0x6000e0d20ea0086c00900700de0ed90dd006bb30"
+},
+"0x72181c2739928976e82d1cc1786b09f9a59b52de": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x79989b09c5991d688aba621416e0cb983e66b8c8": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7a27c7b7e2536e452c57d3e8b909d9ecba2e2eee": {
+"code_len": 22142,
+"name": null,
+"symbol": null,
+"token0": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"token1": "0xa1290d69c65a6fe4df752f95823fae25cb99e5a7",
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0x7f1a4de6c4a26f42be9e0f6fd46b35c67ee7fbf8": {
+"code_len": 6588,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": "0xb31c1c5ba2d96e601f165ec2947601a4f5e2321b"
+},
+"0xbf176b8bc95a2b944ee97a85a97eea912a4a9da7": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc537e898cd774e2dcba3b14ea6f34c93d5ea45e1": {
+"code_len": 2304,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xc656e6c85482e43226366097fadb5140828f459e": {
+"code_len": 0,
+"name": "",
+"symbol": "",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xcb177d123658d5b5656d7c08719b1bb1ed9dbd19": {
+"code_len": 171,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdfea386f471d15d8b2ddb931f5e57713974c7899": {
+"code_len": 2203,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xdfec1c89ff3b45361d9ffbec4e45f0ebb2098698": {
+"code_len": 1107,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xe979438b331b28d3246f8444b74cab0f874b40e8": {
+"code_len": 170,
+"name": null,
+"symbol": null,
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": null,
+"owner": null
+},
+"0xfaba8f777996c0c28fe9e6554d84cb30ca3e1881": {
+"code_len": 176,
+"name": "Wrapped stataWSTETH",
+"symbol": "wstataWSTETH",
+"token0": null,
+"token1": null,
+"coin0": null,
+"asset": "0x7f39c581f595b53c5cb19bd0b3f8da6c935e2ca0",
+"owner": "0x9eba7c5827b2a7cfa8a4dc69b23f22e46f622f91"
+}
+}

@@ -1,0 +1,33 @@
+{
+ "worst_discount": 0.06498066999999996,
+ "worst_date": "2022-06-19",
+ "apr2026_max_discount": 0.007480654545699683,
+ "fwd30_max_discount": 0.008230676917251323,
+ "fwd30_max_discount_date": "2024-04-01",
+ "fwd30_max_wst_liq_all_venues": 9084.024657150956,
+ "fwd30_max_wst_liq_date": "2026-11-01",
+ "fwd30_median_wst_liq_all_venues": 0.21429333162138253,
+ "jun2022_wst_liq_last": 463026.1784196616,
+ "jun2022_wst_liq_max": 703208.1296377121,
+ "jun2022_wst_liq_max_date": "2026-03-01",
+ "jun2022_loop_share_last": {
+  "aave_core": 0.9277364521886936,
+  "aave_lido": 0.9859434984795235,
+  "spark": 0.7747827374046683
+ },
+ "jun2022_lev_share_last": {
+  "aave_core": 0.21046161552133266,
+  "aave_lido": 0.327944407174963,
+  "spark": 0.23743224634536686
+ },
+ "fwd30_loop_share_max": {
+  "aave_core": 0.04987291345678875,
+  "aave_lido": 0.10820645812146518,
+  "spark": 0.02539824305307545
+ },
+ "fwd30_loop_share_max_date": {
+  "aave_core": "2026-11-01",
+  "aave_lido": "2026-11-01",
+  "spark": "2026-04-19"
+ }
+}

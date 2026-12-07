@@ -1,4 +1,5 @@
-"""Shared matplotlib style for paper figures (validated categorical order, thin marks, recessive axes)."""
+"""Matplotlib settings shared by all figures. Figures are written to output/figures/."""
+import os
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 SERIES = ["#257de0", "#f47230", "#00b894", "#f2a600", "#ee7fac", "#008a17", "#6a4ce2", "#ec4647"]
@@ -13,4 +14,6 @@ def apply():
         "lines.linewidth": 1.4, "legend.frameon": False, "figure.dpi": 200, "savefig.bbox": "tight", "savefig.pad_inches": 0.02,
         "pdf.fonttype": 42,
     })
-W1, W2 = 3.3, 6.6   # single / double column widths (inches) in LIPIcs
+W1, W2 = 3.3, 6.6   # single- and double-column widths in inches
+FIG = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "output", "figures")
+os.makedirs(FIG, exist_ok=True)

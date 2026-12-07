@@ -1,0 +1,98 @@
+{
+ "aave_core:2025-06-01": {
+  "wst_levered": 967962.4819979558,
+  "wst_by_dominant_debt": {
+   "BTC": 0.098,
+   "ETH": 0.328,
+   "USD": 0.5722,
+   "other": 0.0018
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.5209,
+   "USD": 0.4138,
+   "BTC": 0.0635,
+   "other": 0.0018,
+   "wstETH_debt": 0.0003
+  },
+  "check_debt_ratio": 1.0000000000000069
+ },
+ "aave_core:2026-11-26": {
+  "wst_levered": 950217.583318143,
+  "wst_by_dominant_debt": {
+   "BTC": 0.0084,
+   "ETH": 0.2705,
+   "USD": 0.7184,
+   "other": 0.0027
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.4399,
+   "USD": 0.5514,
+   "BTC": 0.0048,
+   "other": 0.0038,
+   "wstETH_debt": 0.0001
+  },
+  "check_debt_ratio": 0.9999999999999922
+ },
+ "spark:2025-06-01": {
+  "wst_levered": 661088.0200385654,
+  "wst_by_dominant_debt": {
+   "BTC": 0.0037,
+   "ETH": 0.4015,
+   "USD": 0.5948
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.6221,
+   "USD": 0.3751,
+   "BTC": 0.0029,
+   "other": 0.0,
+   "wstETH_debt": 0.0
+  },
+  "check_debt_ratio": 1.0000000000000016
+ },
+ "spark:2026-11-26": {
+  "wst_levered": 1049604.9319350198,
+  "wst_by_dominant_debt": {
+   "BTC": 0.0245,
+   "ETH": 0.3065,
+   "USD": 0.6691
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.4346,
+   "USD": 0.5426,
+   "BTC": 0.0228,
+   "other": 0.0,
+   "wstETH_debt": 0.0
+  },
+  "check_debt_ratio": 1.0000000000000013
+ },
+ "aave_lido:2025-06-01": {
+  "wst_levered": 182481.76981561293,
+  "wst_by_dominant_debt": {
+   "ETH": 0.9244,
+   "USD": 0.0756
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.9681,
+   "USD": 0.0319,
+   "BTC": 0.0,
+   "other": 0.0,
+   "wstETH_debt": 0.0003
+  },
+  "check_debt_ratio": 1.0000000000000018
+ },
+ "aave_lido:2026-11-26": {
+  "wst_levered": 42177.25221293861,
+  "wst_by_dominant_debt": {
+   "ETH": 0.3327,
+   "USD": 0.6673
+  },
+  "debt_usd_by_class": {
+   "ETH": 0.4744,
+   "USD": 0.5256,
+   "BTC": 0.0,
+   "other": 0.0,
+   "wstETH_debt": 0.0001
+  },
+  "check_debt_ratio": 0.9999999999999863
+ }
+}

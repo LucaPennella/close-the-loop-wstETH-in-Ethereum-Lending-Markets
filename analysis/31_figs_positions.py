@@ -2,7 +2,7 @@ import os, sys, json
 import pandas as pd, numpy as np, matplotlib.pyplot as plt, matplotlib.dates as mdates
 sys.path.insert(0, os.path.dirname(__file__))
 import style; style.apply()
-D = os.path.join(os.path.dirname(__file__), "..", "data"); F = os.path.join(os.path.dirname(__file__), "..", "paper", "figures")
+D = os.path.join(os.path.dirname(__file__), "..", "data"); F = style.FIG
 A = pd.read_parquet(f"{D}/processed/positions_agg.parquet"); A["date"] = pd.to_datetime(A.date)
 cust = pd.read_parquet(f"{D}/processed/custody_daily.parquet"); cust["date"] = pd.to_datetime(cust.date); cust = cust.set_index("date")
 NAMES = {"aave_core": "Aave V3 Core", "spark": "Spark", "aave_lido": "Aave V3 Lido"}

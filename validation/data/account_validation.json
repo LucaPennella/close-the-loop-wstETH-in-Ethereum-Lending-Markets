@@ -1,0 +1,101 @@
+{
+ "census": {
+  "pairs": 67,
+  "labels_n": {
+   "confirmed_recursion": 25,
+   "consistent_inconclusive": 15,
+   "confirmed_recursion_multitx": 15,
+   "migrated_loop": 12
+  },
+  "labels_wst_share": {
+   "confirmed_recursion": 0.2064,
+   "confirmed_recursion_multitx": 0.3334,
+   "consistent_inconclusive": 0.0615,
+   "migrated_loop": 0.3986
+  }
+ },
+ "control": {
+  "pairs": 35,
+  "labels_n": {
+   "consistent_inconclusive": 25,
+   "confirmed_recursion_multitx": 9,
+   "confirmed_recursion": 1
+  },
+  "labels_wst_share": {
+   "confirmed_recursion": 0.0,
+   "confirmed_recursion_multitx": 0.0032,
+   "consistent_inconclusive": 0.9968
+  },
+  "alternative_use_rate": 0.0,
+  "alternative_use_wilson95": [
+   0,
+   0.09890426758938868
+  ],
+  "confirmed_rate": 0.2857142857142857,
+  "confirmed_wilson95": [
+   0.16326363398295565,
+   0.45055248069821086
+  ]
+ },
+ "random": {
+  "pairs": 60,
+  "labels_n": {
+   "consistent_inconclusive": 28,
+   "confirmed_recursion": 19,
+   "confirmed_recursion_multitx": 7,
+   "migrated_loop": 5,
+   "alternative_use": 1
+  },
+  "labels_wst_share": {
+   "alternative_use": 0.0,
+   "confirmed_recursion": 0.1838,
+   "confirmed_recursion_multitx": 0.3395,
+   "consistent_inconclusive": 0.2943,
+   "migrated_loop": 0.1823
+  },
+  "alternative_use_rate": 0.016666666666666666,
+  "alternative_use_wilson95": [
+   0.002948083860873682,
+   0.08855338226779477
+  ],
+  "confirmed_rate": 0.5166666666666667,
+  "confirmed_wilson95": [
+   0.39307594850843575,
+   0.6382515871422999
+  ]
+ },
+ "census_coverage": {
+  "aave_core_2025-05-01": 0.9047468715336059,
+  "spark_2025-05-01": 0.9283454925724708,
+  "aave_lido_2025-05-01": 0.86412406575857,
+  "all_2025-05-01": 0.9034257965031077,
+  "labels_wst_2025-05-01": {
+   "confirmed_recursion": 0.2257,
+   "confirmed_recursion_multitx": 0.338,
+   "consistent_inconclusive": 0.2285,
+   "migrated_loop": 0.1174
+  },
+  "aave_core_2026-04-18": 0.9682074018472311,
+  "spark_2026-04-18": 0.8194141939330635,
+  "aave_lido_2026-04-18": 0.9307420270024728,
+  "all_2026-04-18": 0.9262916384659293,
+  "labels_wst_2026-04-18": {
+   "alternative_use": 0.0,
+   "confirmed_recursion": 0.1484,
+   "confirmed_recursion_multitx": 0.4767,
+   "consistent_inconclusive": 0.0782,
+   "migrated_loop": 0.2306
+  },
+  "aave_core_2026-11-26": 0.9442386899015311,
+  "spark_2026-11-26": 0.9000751798793162,
+  "aave_lido_2026-11-26": 0.8642986292072437,
+  "all_2026-11-26": 0.9163718646612348,
+  "labels_wst_2026-11-26": {
+   "alternative_use": 0.0,
+   "confirmed_recursion": 0.2105,
+   "confirmed_recursion_multitx": 0.2686,
+   "consistent_inconclusive": 0.0689,
+   "migrated_loop": 0.3997
+  }
+ }
+}

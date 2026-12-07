@@ -1,0 +1,201 @@
+{
+ "hf_reconciliation": {
+  "n": 123051,
+  "median_relerr": 3.7807001874367876e-14,
+  "p99_relerr": 0.00012196539016847801,
+  "max_relerr": 0.00015920495311267643,
+  "share_within_1e-3": 1.0
+ },
+ "lt_mapping_check_pure_wsteth": {
+  "n": 60360,
+  "share_lt_match_1bp": 0.9861497680583168,
+  "share_lt_match_10bp": 1.0
+ },
+ "omega_vs_proxy_classified": {
+  "share_omega_gt_s_by_1pp": 0.032053276902968816,
+  "share_omega_lt_s_by_1pp": 0.0,
+  "median_abs_diff": 9.303668946358812e-14,
+  "max_omega": 1.00012573806783
+ },
+ "max_abs_diff_exact_vs_proxy_wst_share": 9.914367116170553e-08,
+ "status_changes": {
+  "2025-04-07_0.01": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-04-07_0.03": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-04-07_0.05": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-04-07_0.1": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-04-07_0.2": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-05-01_0.01": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-05-01_0.03": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-05-01_0.05": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-05-01_0.1": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2025-05-01_0.2": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-04-18_0.01": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-04-18_0.03": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-04-18_0.05": {
+   "status_changes": 1,
+   "wst_changes": 0.002765676531294335
+  },
+  "2026-04-18_0.1": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-04-18_0.2": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-11-26_0.01": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-11-26_0.03": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-11-26_0.05": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-11-26_0.1": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  },
+  "2026-11-26_0.2": {
+   "status_changes": 0,
+   "wst_changes": 0.0
+  }
+ },
+ "final_5pct_exact": [
+  {
+   "pool": "aave_core",
+   "excl_top": 0,
+   "accounts": 203,
+   "wst_share_boundary": 0.9244655835996777,
+   "acct_share_boundary": 0.22167487684729065,
+   "wst_boundary": 198130.4797494318
+  },
+  {
+   "pool": "aave_core",
+   "excl_top": 1,
+   "accounts": 202,
+   "wst_share_boundary": 0.6561515692734368,
+   "acct_share_boundary": 0.21782178217821782,
+   "wst_boundary": 30891.752503408687
+  },
+  {
+   "pool": "aave_core",
+   "excl_top": 5,
+   "accounts": 198,
+   "wst_share_boundary": 0.5892575724435375,
+   "acct_share_boundary": 0.20707070707070707,
+   "wst_boundary": 14417.412030717063
+  },
+  {
+   "pool": "aave_core",
+   "excl_top": 10,
+   "accounts": 193,
+   "wst_share_boundary": 0.5129197027377128,
+   "acct_share_boundary": 0.19689119170984457,
+   "wst_boundary": 6129.83220840255
+  },
+  {
+   "pool": "spark",
+   "excl_top": 0,
+   "accounts": 71,
+   "wst_share_boundary": 0.7376556537342461,
+   "acct_share_boundary": 0.5774647887323944,
+   "wst_boundary": 237268.06829170324
+  },
+  {
+   "pool": "spark",
+   "excl_top": 1,
+   "accounts": 70,
+   "wst_share_boundary": 0.6095684024696427,
+   "acct_share_boundary": 0.5714285714285714,
+   "wst_boundary": 131745.20495328715
+  },
+  {
+   "pool": "spark",
+   "excl_top": 5,
+   "accounts": 66,
+   "wst_share_boundary": 0.6037521789877991,
+   "acct_share_boundary": 0.5606060606060606,
+   "wst_boundary": 58816.20673861243
+  },
+  {
+   "pool": "spark",
+   "excl_top": 10,
+   "accounts": 61,
+   "wst_share_boundary": 0.5740975727023838,
+   "acct_share_boundary": 0.5573770491803278,
+   "wst_boundary": 27046.39298844701
+  },
+  {
+   "pool": "aave_lido",
+   "excl_top": 0,
+   "accounts": 62,
+   "wst_share_boundary": 0.982935992926218,
+   "acct_share_boundary": 0.6290322580645161,
+   "wst_boundary": 13789.596506150629
+  },
+  {
+   "pool": "aave_lido",
+   "excl_top": 1,
+   "accounts": 61,
+   "wst_share_boundary": 0.9711691654803797,
+   "acct_share_boundary": 0.6229508196721312,
+   "wst_boundary": 8063.897792007477
+  },
+  {
+   "pool": "aave_lido",
+   "excl_top": 5,
+   "accounts": 57,
+   "wst_share_boundary": 0.9438862883454991,
+   "acct_share_boundary": 0.5964912280701754,
+   "wst_boundary": 4026.7811214403405
+  },
+  {
+   "pool": "aave_lido",
+   "excl_top": 10,
+   "accounts": 52,
+   "wst_share_boundary": 0.8910730825275384,
+   "acct_share_boundary": 0.5576923076923077,
+   "wst_boundary": 1958.328091899767
+  }
+ ]
+}

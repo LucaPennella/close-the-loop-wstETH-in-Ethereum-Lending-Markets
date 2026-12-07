@@ -2,7 +2,7 @@ import os, sys, json
 import pandas as pd, numpy as np, matplotlib.pyplot as plt, matplotlib.dates as mdates
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import style; style.apply()
-D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); F = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "paper", "figures")
+D = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data"); F = style.FIG
 R = pd.DataFrame([r for r in json.load(open(f"{D}/raw/weth_rate_models.json")) if "error" not in r]); R["date"] = pd.to_datetime(R.date)
 RD = json.load(open(f"{D}/processed/rate_design.json"))
 NAMES = {"aave_core": "Aave V3 Core", "spark": "Spark", "aave_lido": "Aave V3 Lido"}

@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+
+# unpacked caches (the zip files are tracked)
+validation/data/reads/
+validation/data/receipts/
+
+# working copies written by the collection scripts; the archived versions are tracked
+data/raw/events/
+data/raw/wsteth_transfer/
+data/raw/snapshots/
+data/raw/*.log
+
+# optional clone of the AFT 2025 dataset
+ext/
