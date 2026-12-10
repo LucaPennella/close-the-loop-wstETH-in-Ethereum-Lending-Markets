@@ -18,6 +18,7 @@ data/
   raw/        what came from the chain: logs, snapshots, daily state, oracle feed, rate models, cached reads
   processed/  decoded tables and every summary the paper draws on
 output/       generated LaTeX macros (numbers.tex, review_numbers.tex), holders_table.tex and figures/
+docs/         technical_appendix.md: contract addresses, event filters, on-chain queries, checks, derivations
 run.py        runs the stages below in order
 ```
 
@@ -63,22 +64,32 @@ never calls the network. Delete a cache to query the chain again.
 
 ## Where each result comes from
 
+Numbering follows the ICBC submission. Details that the paper leaves out for space (contract addresses, event filters,
+on-chain queries, accounting checks, attribution rules, derivations and extra stress scenarios) are in
+[`docs/technical_appendix.md`](docs/technical_appendix.md).
+
 | In the paper | Produced by | Output |
 |---|---|---|
 | Fig. 3, stock of wstETH and leverage | `analysis/31_figs_positions.py` | `output/figures/fig_composition_leverage.pdf` |
-| Fig. 4, construction and transfer activity | `validation/scripts/v13_fig_mechanics.py` | `output/figures/fig_mechanics.pdf` |
-| Fig. 5, shock sensitivity and leverage, 26 Nov 2026 | `validation/scripts/v14_figs_risk_april.py` | `output/figures/fig_icbc_final_risk.pdf` |
-| Fig. 6, April 2026 funding and positions | `validation/scripts/v14_figs_risk_april.py` | `output/figures/fig_icbc_april.pdf` |
-| Table I, coverage by venue | `v01_headline_numbers.py`, `v03_enabled_collateral.py` | `validation/data/headline_numbers.json` (`table1`), `enabled_collateral.json` |
-| Table II, borrowers with loop exposure | `v03_enabled_collateral.py`, `v01_headline_numbers.py` | `enabled_collateral.json` (`final_2026-11-26`), `headline_numbers.json` (`table2`) |
-| Table III, transaction-level validation | `v12_account_validation.py` | `validation/data/account_validation.csv`, `.json` |
-| Table IV, deposits with WETH borrowing | `v01_headline_numbers.py`, `v08_net_matching.py`, `v10_funding_path_estimates.py` | `headline_numbers.json` (`table3_match`), `net_matching.json`, `funding_path_estimates.json` |
-| Table V, log filters | `analysis/01_collect_lending_events.py`, `07_collect_atoken_transfers.py` | `data/raw/lending_logs_raw.parquet` |
+| Fig. 4, shock sensitivity and leverage, 26 Nov 2026 | `validation/scripts/v14_figs_risk_april.py` | `output/figures/fig_icbc_final_risk.pdf` |
+| Fig. 5, April 2026 funding and positions | `validation/scripts/v14_figs_risk_april.py` | `output/figures/fig_icbc_april.pdf` |
+| Fig. 6, construction and transfer activity | `validation/scripts/v13_fig_mechanics.py` | `output/figures/fig_mechanics.pdf` |
+| Table I, e-mode parameters and opening leverage | `analysis/09_collect_risk_params.py` | `data/raw/emode_params.json` |
+| Table II, coverage by market | `v01_headline_numbers.py`, `v03_enabled_collateral.py` | `validation/data/headline_numbers.json` (`table1`), `enabled_collateral.json` |
+| Table III, accounting and collateral-flag checks | `v03_enabled_collateral.py`, `v04_shock_sensitivity.py`, `v15_numbers.py` | `enabled_collateral.json`, macros in `output/review_numbers.tex` |
+| Table IV, loop-compatible accounts | `v03_enabled_collateral.py`, `v01_headline_numbers.py` | `enabled_collateral.json` (`final_2026-11-26`), `headline_numbers.json` (`table2`) |
+| Table V, classified wstETH by transaction evidence | `v12_account_validation.py` | `validation/data/account_validation.csv`, `.json` |
+| Table VI, transaction evidence by account-market pair | `v12_account_validation.py` | `validation/data/account_validation.csv`, `.json` |
+| Table VII, matched flows and funding paths | `v01_headline_numbers.py`, `v08_net_matching.py`, `v10_funding_path_estimates.py` | `headline_numbers.json` (`table3_match`), `net_matching.json`, `funding_path_estimates.json` |
+| Table VIII, additional matched-flow measures | `v08_net_matching.py` | `net_matching.json`, macros in `output/review_numbers.tex` |
+| Table IX, oracle-price shock sensitivity | `v04_shock_sensitivity.py` | `validation/data/exact_shock.json` |
+| Table X, April 2026 balance decomposition | `v03_enabled_collateral.py`, `v01_headline_numbers.py` | `validation/data/reclassified_accounts.csv` |
+| Contract addresses and event filters | `analysis/15_resolve_markets.py`, `01_collect_lending_events.py`, `07_collect_atoken_transfers.py` | `data/raw/market_resolution.json`, `data/raw/lending_logs_raw.parquet` |
 | Validation numbers in the text (macros `\r...`) | `validation/scripts/v15_numbers.py` | `output/review_numbers.tex` |
 | Other numbers in the text | `analysis/50_make_numbers.py`, `v01_headline_numbers.py` | `output/numbers.tex` (macros `\n...`), `headline_numbers.json` |
 | Custody universe | `analysis/14_holder_universe.py`, `labels.py`, `54_holder_table.py` | `data/processed/holder_universe.csv`, `output/holders_table.tex` |
-| Historical market discount (appendix) | `analysis/52_oracle_counterfactual.py` | `data/processed/oracle_counterfactual.json` |
-| Launch-day case (appendix) | `analysis/20_case_study_launch_day.py` | `data/processed/case_launch_day_*.csv`, `.json` |
+| Historical market discounts (Section V-C; `docs/`, section 13) | `analysis/52_oracle_counterfactual.py` | `data/processed/oracle_counterfactual.json` |
+| Launch-day case (Section V-B; `docs/`, section 14) | `analysis/20_case_study_launch_day.py` | `data/processed/case_launch_day_*.csv`, `.json` |
 
 Figures 1 and 2 are diagrams drawn in TikZ. The analysis stage also writes figures that are not in this version of the
 paper (`fig_custody`, `fig_carry_event`, `fig_rate_design`, `fig_risk`).
